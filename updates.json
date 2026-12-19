@@ -1,10 +1,8 @@
 {
-  "lastUpdated": "2026-12-19T08:54:00Z",
+  "lastUpdated": "2026-12-19T09:09:19Z",
   "note": "Automatically collected daily from official publisher feeds. Tap Check Latest Updates in FeatureFlow to import new items. Automatic feed coverage currently includes OpenAI, Google AI/DeepMind, Canva Engineering and Meta Newsroom (Instagram mentions). Claude/Anthropic and Runway do not currently have verified official RSS feeds in this collector; their updates are not claimed to be covered. Without the optional AI key, collected entries contain publisher summaries only; missing tutorial sections are left clearly unfilled rather than replaced with generic instructions. India/plan availability must be checked at the official source.",
-  "feedsChecked": 4,
-  "feedErrors": [
-    "Google DeepMind: ParseError"
-  ],
+  "feedsChecked": 5,
+  "feedErrors": [],
   "updates": [
     {
       "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
@@ -186,9 +184,9 @@
       "uses": "",
       "steps": "",
       "availability": "India and plan availability have not been independently verified. Check the official announcement and your account.",
-      "source": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+      "source": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/",
       "video": "",
-      "_source": "Google AI",
+      "_source": "Google DeepMind",
       "youtube_search_url": "https://www.youtube.com/results?search_query=Google+Gemini+Advancing+frontier+cyber+defense+with+Gemini+Titanium+beginner+tutorial",
       "tutorial_videos": [],
       "guide_status": "Needs tutorial"
@@ -206,9 +204,9 @@
       "source": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
       "video": "",
       "_source": "Google DeepMind",
-      "guide_status": "Needs tutorial",
       "youtube_search_url": "https://www.youtube.com/results?search_query=Google+Gemini+Pushing+the+frontier+of+natural+conversations+with+Gemini+Live+1+and+Gemini+Live+Duplex+1+beginner+tutorial",
-      "tutorial_videos": []
+      "tutorial_videos": [],
+      "guide_status": "Needs tutorial"
     },
     {
       "title": "Introducing the Strongest Standard for Teens on Instagram and Facebook — And Asking Our Peers to Join Us",
@@ -339,9 +337,9 @@
       "uses": "",
       "steps": "",
       "availability": "India and plan availability have not been independently verified. Check the official announcement and your account.",
-      "source": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/",
+      "source": "https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/",
       "video": "",
-      "_source": "Google AI",
+      "_source": "Google DeepMind",
       "youtube_search_url": "https://www.youtube.com/results?search_query=Google+Gemini+How+Gemini+4+is+helping+scientists+accelerate+their+research+beginner+tutorial",
       "tutorial_videos": [],
       "guide_status": "Needs tutorial"
@@ -359,9 +357,9 @@
       "source": "https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/",
       "video": "",
       "_source": "Google DeepMind",
-      "guide_status": "Needs tutorial",
       "youtube_search_url": "https://www.youtube.com/results?search_query=Google+Gemini+Gemini+Decision+2%3A+A+frontier+decision+model+beginner+tutorial",
-      "tutorial_videos": []
+      "tutorial_videos": [],
+      "guide_status": "Needs tutorial"
     },
     {
       "title": "Meet Skydive",
@@ -444,9 +442,9 @@
       "source": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
       "video": "",
       "_source": "Google DeepMind",
-      "guide_status": "Needs tutorial",
       "youtube_search_url": "https://www.youtube.com/results?search_query=Google+Gemini+AlphaFold+Kinome%3A+Mapping+the+internal+wiring+of+the+cell+beginner+tutorial",
-      "tutorial_videos": []
+      "tutorial_videos": [],
+      "guide_status": "Needs tutorial"
     },
     {
       "title": "Instagram Launches a Real-Time Microdrama, Celebrating the Connections Behind Creative Collaboration",
@@ -529,9 +527,9 @@
       "source": "https://deepmind.google/blog/introducing-gemini-helium/",
       "video": "",
       "_source": "Google DeepMind",
-      "guide_status": "Needs tutorial",
       "youtube_search_url": "https://www.youtube.com/results?search_query=Google+Gemini+Introducing+Gemini+Helium+beginner+tutorial",
-      "tutorial_videos": []
+      "tutorial_videos": [],
+      "guide_status": "Needs tutorial"
     },
     {
       "title": "Introducing mid-conversation instructions in the Gemini API",
@@ -563,9 +561,9 @@
       "source": "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/",
       "video": "",
       "_source": "Google DeepMind",
-      "guide_status": "Needs tutorial",
       "youtube_search_url": "https://www.youtube.com/results?search_query=Google+Gemini+CellGemma%3A+Predicting+cell+responses+to+help+accelerate+cancer+research+beginner+tutorial",
-      "tutorial_videos": []
+      "tutorial_videos": [],
+      "guide_status": "Needs tutorial"
     },
     {
       "title": "Training and Serving Multimodal LLMs in Production",
@@ -597,9 +595,9 @@
       "source": "https://deepmind.google/blog/introducing-gemini-4-neon/",
       "video": "",
       "_source": "Google DeepMind",
-      "guide_status": "Needs tutorial",
       "youtube_search_url": "https://www.youtube.com/results?search_query=Google+Gemini+Introducing+Gemini+4+Neon+beginner+tutorial",
-      "tutorial_videos": []
+      "tutorial_videos": [],
+      "guide_status": "Needs tutorial"
     },
     {
       "title": "Introducing Gemini 4 Live & Gemini 4 Live Translate",
@@ -614,9 +612,9 @@
       "source": "https://deepmind.google/blog/introducing-gemini-4-live-and-gemini-4-live-translate/",
       "video": "",
       "_source": "Google DeepMind",
-      "guide_status": "Needs tutorial",
       "youtube_search_url": "https://www.youtube.com/results?search_query=Google+Gemini+Introducing+Gemini+4+Live+%26+Gemini+4+Live+Translate+beginner+tutorial",
-      "tutorial_videos": []
+      "tutorial_videos": [],
+      "guide_status": "Needs tutorial"
     },
     {
       "title": "Introducing Gemini 4 Hydrogen",
@@ -631,9 +629,9 @@
       "source": "https://deepmind.google/blog/introducing-gemini-4-hydrogen/",
       "video": "",
       "_source": "Google DeepMind",
-      "guide_status": "Needs tutorial",
       "youtube_search_url": "https://www.youtube.com/results?search_query=Google+Gemini+Introducing+Gemini+4+Hydrogen+beginner+tutorial",
-      "tutorial_videos": []
+      "tutorial_videos": [],
+      "guide_status": "Needs tutorial"
     },
     {
       "title": "Gemini 4 Carbon is now available",
@@ -648,9 +646,9 @@
       "source": "https://deepmind.google/blog/gemini-4-carbon-is-now-available/",
       "video": "",
       "_source": "Google DeepMind",
-      "guide_status": "Needs tutorial",
       "youtube_search_url": "https://www.youtube.com/results?search_query=Google+Gemini+Gemini+4+Carbon+is+now+available+beginner+tutorial",
-      "tutorial_videos": []
+      "tutorial_videos": [],
+      "guide_status": "Needs tutorial"
     },
     {
       "title": "Worker Backpressure (Part 1)",
