@@ -145,7 +145,7 @@ def make_beginner_guide(item):
     if not GEMINI_API_KEY:
         item["guide_status"] = "Needs tutorial"
         item["uses"] = "A detailed tutorial is not available yet. This item includes the publisher's announcement summary."
-        item["steps"] = "1. Read the explanation above.\\n2. Open the official source to check exact instructions and availability.\\n3. Try the feature only if it is visible in your account."
+        item["steps"] = ""
         return item
     prompt = (
         "Create a beginner-friendly guide in plain English using ONLY the announcement facts below. "
@@ -171,7 +171,7 @@ def make_beginner_guide(item):
     except Exception as exc:
         item["guide_status"] = "Needs tutorial"
         item["uses"] = "The optional free AI service was unavailable or its quota was reached. No tutorial was invented."
-        item["steps"] = "1. Read the publisher's announcement summary.\\n2. Check the official source for exact instructions.\\n3. Try the feature only if it is available in your account."
+        item["steps"] = ""
         item["guide_error"] = type(exc).__name__
     return item
 
@@ -220,7 +220,7 @@ def main():
         "Automatically collected daily from official publisher feeds. Tap Check Latest Updates in FeatureFlow to import new items. "
         "Automatic feed coverage currently includes OpenAI, Google AI/DeepMind, Canva Engineering and Meta Newsroom (Instagram mentions). "
         "Claude/Anthropic and Runway do not currently have verified official RSS feeds in this collector; their updates are not claimed to be covered. "
-        "Tutorial guidance is a basic reading checklist, not an AI-generated feature tutorial. India/plan availability must be checked at the official source."
+        "Without the optional AI key, collected entries contain publisher summaries only; missing tutorial sections are left clearly unfilled rather than replaced with generic instructions. India/plan availability must be checked at the official source."
     )
     result = {"lastUpdated": now, "note": note, "feedsChecked": checked, "feedErrors": failures, "updates": updates}
     OUTPUT.write_text(json.dumps(result, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
