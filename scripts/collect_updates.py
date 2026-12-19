@@ -126,9 +126,9 @@ def parse_feed(xml_bytes, config):
         # Exclude broad roundups, customer stories and research articles that are not
         # actionable product-feature announcements for a learner.
         non_feature_patterns = (
-            r"\\b(20\\d{2} highlights|year in review|roundup|customer story|customer stories|case study|case studies)\\b",
-            r"\\b(report|research paper|measuring|how we built|beyond your means)\\b",
-            r"\\b(disrupting the connectivity|election report)\\b",
+            r"\b(20\d{2} highlights|year in review|roundup|customer story|customer stories|case study|case studies)\b",
+            r"\b(report|research paper|measuring|how we built|beyond your means)\b",
+            r"\b(disrupting the connectivity|election report)\b",
         )
         if any(re.search(pattern, title.lower()) for pattern in non_feature_patterns):
             continue
