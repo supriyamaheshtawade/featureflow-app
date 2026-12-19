@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-19T07:41:22Z",
+  "lastUpdated": "2026-12-19T08:54:00Z",
   "note": "Automatically collected daily from official publisher feeds. Tap Check Latest Updates in FeatureFlow to import new items. Automatic feed coverage currently includes OpenAI, Google AI/DeepMind, Canva Engineering and Meta Newsroom (Instagram mentions). Claude/Anthropic and Runway do not currently have verified official RSS feeds in this collector; their updates are not claimed to be covered. Without the optional AI key, collected entries contain publisher summaries only; missing tutorial sections are left clearly unfilled rather than replaced with generic instructions. India/plan availability must be checked at the official source.",
   "feedsChecked": 4,
   "feedErrors": [
