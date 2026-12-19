@@ -1,8 +1,10 @@
 {
-  "lastUpdated": "2026-12-19T07:27:45Z",
+  "lastUpdated": "2026-12-19T07:39:34Z",
   "note": "Automatically collected daily from official publisher feeds. Tap Check Latest Updates in FeatureFlow to import new items. Automatic feed coverage currently includes OpenAI, Google AI/DeepMind, Canva Engineering and Meta Newsroom (Instagram mentions). Claude/Anthropic and Runway do not currently have verified official RSS feeds in this collector; their updates are not claimed to be covered. Without the optional AI key, collected entries contain publisher summaries only; missing tutorial sections are left clearly unfilled rather than replaced with generic instructions. India/plan availability must be checked at the official source.",
-  "feedsChecked": 5,
-  "feedErrors": [],
+  "feedsChecked": 4,
+  "feedErrors": [
+    "Google DeepMind: ParseError"
+  ],
   "updates": [
     {
       "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
@@ -17,6 +19,8 @@
       "source": "https://openai.com/index/human-oversight-of-ai-research",
       "video": "",
       "_source": "OpenAI News",
+      "youtube_search_url": "https://www.youtube.com/results?search_query=ChatGPT+Staying+in+the+loop%3A+Measuring+human+oversight+of+agent-mediated+AI+research+beginner+tutorial",
+      "tutorial_videos": [],
       "guide_status": "Needs tutorial"
     },
     {
@@ -32,6 +36,8 @@
       "source": "https://openai.com/index/how-we-built-intelligent-ui",
       "video": "",
       "_source": "OpenAI News",
+      "youtube_search_url": "https://www.youtube.com/results?search_query=ChatGPT+How+we+built+Intelligent+UI+in+ChatGPT+beginner+tutorial",
+      "tutorial_videos": [],
       "guide_status": "Needs tutorial"
     },
     {
@@ -47,6 +53,8 @@
       "source": "https://openai.com/index/introducing-gpt-live-1-2",
       "video": "",
       "_source": "OpenAI News",
+      "youtube_search_url": "https://www.youtube.com/results?search_query=ChatGPT+Introducing+GPT-Live-1.2+with+full-duplex+video+beginner+tutorial",
+      "tutorial_videos": [],
       "guide_status": "Needs tutorial"
     },
     {
@@ -62,6 +70,8 @@
       "source": "https://openai.com/business/customer-stories/abundance-wealth-counselors",
       "video": "",
       "_source": "OpenAI News",
+      "youtube_search_url": "https://www.youtube.com/results?search_query=ChatGPT+How+a+small+wealth+firm+puts+ChatGPT%2C+Codex%2C+and+dots+to+work+beginner+tutorial",
+      "tutorial_videos": [],
       "guide_status": "Needs tutorial"
     },
     {
@@ -77,6 +87,8 @@
       "source": "https://openai.com/business/customer-stories/qodo",
       "video": "",
       "_source": "OpenAI News",
+      "youtube_search_url": "https://www.youtube.com/results?search_query=ChatGPT+Qodo+reviews+code+1.5x+as+fast+with+50%25+fewer+tokens+beginner+tutorial",
+      "tutorial_videos": [],
       "guide_status": "Needs tutorial"
     },
     {
@@ -92,6 +104,8 @@
       "source": "https://openai.com/index/market-beyond-your-means",
       "video": "",
       "_source": "OpenAI News",
+      "youtube_search_url": "https://www.youtube.com/results?search_query=ChatGPT+Market+beyond+your+means+beginner+tutorial",
+      "tutorial_videos": [],
       "guide_status": "Needs tutorial"
     },
     {
@@ -107,6 +121,8 @@
       "source": "https://about.fb.com/news/2026/12/meta-2026-highlights-ai-glasses-data-centers-muse-youth-well-being/",
       "video": "",
       "_source": "Meta Newsroom",
+      "youtube_search_url": "https://www.youtube.com/results?search_query=Instagram+Meta%E2%80%99s+2026+Highlights%3A+Muse%2C+AI+Glasses%2C+and+Building+a+Positive+AI+Future+beginner+tutorial",
+      "tutorial_videos": [],
       "guide_status": "Needs tutorial"
     },
     {
@@ -122,6 +138,8 @@
       "source": "https://openai.com/index/global-post-election-report",
       "video": "",
       "_source": "OpenAI News",
+      "youtube_search_url": "https://www.youtube.com/results?search_query=ChatGPT+Global+post-election+report+beginner+tutorial",
+      "tutorial_videos": [],
       "guide_status": "Needs tutorial"
     },
     {
@@ -137,6 +155,8 @@
       "source": "https://openai.com/business/customer-stories/perfectted",
       "video": "",
       "_source": "OpenAI News",
+      "youtube_search_url": "https://www.youtube.com/results?search_query=ChatGPT+PerfectTed+is+making+AI+everyone%E2%80%99s+advantage+beginner+tutorial",
+      "tutorial_videos": [],
       "guide_status": "Needs tutorial"
     },
     {
@@ -152,6 +172,8 @@
       "source": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
       "video": "",
       "_source": "OpenAI News",
+      "youtube_search_url": "https://www.youtube.com/results?search_query=ChatGPT+How+Deutsche+Telekom+turns+conversation+into+connection+beginner+tutorial",
+      "tutorial_videos": [],
       "guide_status": "Needs tutorial"
     },
     {
@@ -164,9 +186,11 @@
       "uses": "",
       "steps": "",
       "availability": "India and plan availability have not been independently verified. Check the official announcement and your account.",
-      "source": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/",
+      "source": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
       "video": "",
-      "_source": "Google DeepMind",
+      "_source": "Google AI",
+      "youtube_search_url": "https://www.youtube.com/results?search_query=Google+Gemini+Advancing+frontier+cyber+defense+with+Gemini+Titanium+beginner+tutorial",
+      "tutorial_videos": [],
       "guide_status": "Needs tutorial"
     },
     {
@@ -182,7 +206,9 @@
       "source": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
       "video": "",
       "_source": "Google DeepMind",
-      "guide_status": "Needs tutorial"
+      "guide_status": "Needs tutorial",
+      "youtube_search_url": "https://www.youtube.com/results?search_query=Google+Gemini+Pushing+the+frontier+of+natural+conversations+with+Gemini+Live+1+and+Gemini+Live+Duplex+1+beginner+tutorial",
+      "tutorial_videos": []
     },
     {
       "title": "Introducing the Strongest Standard for Teens on Instagram and Facebook — And Asking Our Peers to Join Us",
@@ -197,6 +223,8 @@
       "source": "https://about.fb.com/news/2026/12/introducing-strongest-standard-teens-instagram-and-facebook/",
       "video": "",
       "_source": "Meta Newsroom",
+      "youtube_search_url": "https://www.youtube.com/results?search_query=Instagram+Introducing+the+Strongest+Standard+for+Teens+on+Instagram+and+Facebook+%E2%80%94+And+Asking+Our+Peers+to+Join+Us+beginner+tutorial",
+      "tutorial_videos": [],
       "guide_status": "Needs tutorial"
     },
     {
@@ -212,6 +240,8 @@
       "source": "https://about.fb.com/news/2026/12/disrupting-the-connectivity-behind-myanmar-based-scam-center/",
       "video": "",
       "_source": "Meta Newsroom",
+      "youtube_search_url": "https://www.youtube.com/results?search_query=Instagram+Disrupting+the+Connectivity+Behind+Myanmar-Based+Scam+Centers+beginner+tutorial",
+      "tutorial_videos": [],
       "guide_status": "Needs tutorial"
     },
     {
@@ -227,6 +257,8 @@
       "source": "https://about.fb.com/news/2026/12/muse-is-now-in-india-and-connects-people-with-the-brands-they-love-and-use-daily/",
       "video": "",
       "_source": "Meta Newsroom",
+      "youtube_search_url": "https://www.youtube.com/results?search_query=Instagram+Muse+is+Now+in+India+and+Connects+People+with+the+Brands+they+Love+and+Use+Daily+beginner+tutorial",
+      "tutorial_videos": [],
       "guide_status": "Needs tutorial"
     },
     {
@@ -242,6 +274,8 @@
       "source": "https://about.fb.com/news/2026/12/muse-is-now-available-in-india-the-worlds-first-personal-ai-agent-built-for-everyone/",
       "video": "",
       "_source": "Meta Newsroom",
+      "youtube_search_url": "https://www.youtube.com/results?search_query=Instagram+Muse+Is+Now+Available+in+India%3A+The+World%E2%80%99s+First+Personal+AI+Agent+Built+for+Everyone+beginner+tutorial",
+      "tutorial_videos": [],
       "guide_status": "Needs tutorial"
     },
     {
@@ -257,6 +291,8 @@
       "source": "https://openai.com/index/dynamic-weird-machine-programming",
       "video": "",
       "_source": "OpenAI News",
+      "youtube_search_url": "https://www.youtube.com/results?search_query=ChatGPT+Dynamic+Weird+Machine+Programming+beginner+tutorial",
+      "tutorial_videos": [],
       "guide_status": "Needs tutorial"
     },
     {
@@ -272,6 +308,8 @@
       "source": "https://openai.com/index/enterprise-ai-in-2027",
       "video": "",
       "_source": "OpenAI News",
+      "youtube_search_url": "https://www.youtube.com/results?search_query=ChatGPT+AI+use+is+accelerating.+So+is+the+gap+between+companies.+beginner+tutorial",
+      "tutorial_videos": [],
       "guide_status": "Needs tutorial"
     },
     {
@@ -287,6 +325,8 @@
       "source": "https://openai.com/business/customer-stories/meesho-code-review-codex",
       "video": "",
       "_source": "OpenAI News",
+      "youtube_search_url": "https://www.youtube.com/results?search_query=ChatGPT+How+Meesho+lets+AI+clear+low-risk+pull+requests+beginner+tutorial",
+      "tutorial_videos": [],
       "guide_status": "Needs tutorial"
     },
     {
@@ -299,9 +339,11 @@
       "uses": "",
       "steps": "",
       "availability": "India and plan availability have not been independently verified. Check the official announcement and your account.",
-      "source": "https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/",
+      "source": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/",
       "video": "",
-      "_source": "Google DeepMind",
+      "_source": "Google AI",
+      "youtube_search_url": "https://www.youtube.com/results?search_query=Google+Gemini+How+Gemini+4+is+helping+scientists+accelerate+their+research+beginner+tutorial",
+      "tutorial_videos": [],
       "guide_status": "Needs tutorial"
     },
     {
@@ -317,7 +359,9 @@
       "source": "https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/",
       "video": "",
       "_source": "Google DeepMind",
-      "guide_status": "Needs tutorial"
+      "guide_status": "Needs tutorial",
+      "youtube_search_url": "https://www.youtube.com/results?search_query=Google+Gemini+Gemini+Decision+2%3A+A+frontier+decision+model+beginner+tutorial",
+      "tutorial_videos": []
     },
     {
       "title": "Meet Skydive",
@@ -332,6 +376,8 @@
       "source": "https://openai.com/index/meet-skydive",
       "video": "",
       "_source": "OpenAI News",
+      "youtube_search_url": "https://www.youtube.com/results?search_query=ChatGPT+Meet+Skydive+beginner+tutorial",
+      "tutorial_videos": [],
       "guide_status": "Needs tutorial"
     },
     {
@@ -347,6 +393,8 @@
       "source": "https://openai.com/index/preserving-human-understanding",
       "video": "",
       "_source": "OpenAI News",
+      "youtube_search_url": "https://www.youtube.com/results?search_query=ChatGPT+Preserving+human+understanding+in+the+age+of+superintelligence+beginner+tutorial",
+      "tutorial_videos": [],
       "guide_status": "Needs tutorial"
     },
     {
@@ -362,6 +410,8 @@
       "source": "https://openai.com/index/is-insurance-the-answer",
       "video": "",
       "_source": "OpenAI News",
+      "youtube_search_url": "https://www.youtube.com/results?search_query=ChatGPT+Is+insurance+the+answer%3F+beginner+tutorial",
+      "tutorial_videos": [],
       "guide_status": "Needs tutorial"
     },
     {
@@ -377,6 +427,8 @@
       "source": "https://openai.com/business/customer-stories/mixi-codex",
       "video": "",
       "_source": "OpenAI News",
+      "youtube_search_url": "https://www.youtube.com/results?search_query=ChatGPT+How+teams+across+MIXI+build+software+with+Codex+beginner+tutorial",
+      "tutorial_videos": [],
       "guide_status": "Needs tutorial"
     },
     {
@@ -392,7 +444,9 @@
       "source": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
       "video": "",
       "_source": "Google DeepMind",
-      "guide_status": "Needs tutorial"
+      "guide_status": "Needs tutorial",
+      "youtube_search_url": "https://www.youtube.com/results?search_query=Google+Gemini+AlphaFold+Kinome%3A+Mapping+the+internal+wiring+of+the+cell+beginner+tutorial",
+      "tutorial_videos": []
     },
     {
       "title": "Instagram Launches a Real-Time Microdrama, Celebrating the Connections Behind Creative Collaboration",
@@ -407,6 +461,8 @@
       "source": "https://about.fb.com/news/2026/12/instagram-launches-a-real-time-microdrama-celebrating-the-connections-behind-creative-collaboration/",
       "video": "",
       "_source": "Meta Newsroom",
+      "youtube_search_url": "https://www.youtube.com/results?search_query=Instagram+Instagram+Launches+a+Real-Time+Microdrama%2C+Celebrating+the+Connections+Behind+Creative+Collaboration+beginner+tutorial",
+      "tutorial_videos": [],
       "guide_status": "Needs tutorial"
     },
     {
@@ -422,6 +478,8 @@
       "source": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
       "video": "",
       "_source": "Google AI",
+      "youtube_search_url": "https://www.youtube.com/results?search_query=Google+Gemini+Try+your+Google+AI+Ultra+plan+in+eligible+coding+agents+beginner+tutorial",
+      "tutorial_videos": [],
       "guide_status": "Needs tutorial"
     },
     {
@@ -437,6 +495,8 @@
       "source": "https://about.fb.com/news/2026/12/introducing-reeltalk-jimmy-rees-asks-what-shapes-your-instagram-algorithms/",
       "video": "",
       "_source": "Meta Newsroom",
+      "youtube_search_url": "https://www.youtube.com/results?search_query=Instagram+Introducing+ReelTalk%3A+Jimmy+Rees+asks+what+shapes+your+Instagram+algorithms+beginner+tutorial",
+      "tutorial_videos": [],
       "guide_status": "Needs tutorial"
     },
     {
@@ -452,6 +512,8 @@
       "source": "https://blog.google/products-and-platforms/products/search/nano-banana-3-search/",
       "video": "",
       "_source": "Google AI",
+      "youtube_search_url": "https://www.youtube.com/results?search_query=Google+Gemini+Create+and+edit+images+in+Search+with+Nano+Banana+3%2C+our+best+image+model+yet.+beginner+tutorial",
+      "tutorial_videos": [],
       "guide_status": "Needs tutorial"
     },
     {
@@ -467,7 +529,9 @@
       "source": "https://deepmind.google/blog/introducing-gemini-helium/",
       "video": "",
       "_source": "Google DeepMind",
-      "guide_status": "Needs tutorial"
+      "guide_status": "Needs tutorial",
+      "youtube_search_url": "https://www.youtube.com/results?search_query=Google+Gemini+Introducing+Gemini+Helium+beginner+tutorial",
+      "tutorial_videos": []
     },
     {
       "title": "Introducing mid-conversation instructions in the Gemini API",
@@ -482,6 +546,8 @@
       "source": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
       "video": "",
       "_source": "Google AI",
+      "youtube_search_url": "https://www.youtube.com/results?search_query=Google+Gemini+Introducing+mid-conversation+instructions+in+the+Gemini+API+beginner+tutorial",
+      "tutorial_videos": [],
       "guide_status": "Needs tutorial"
     },
     {
@@ -497,7 +563,9 @@
       "source": "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/",
       "video": "",
       "_source": "Google DeepMind",
-      "guide_status": "Needs tutorial"
+      "guide_status": "Needs tutorial",
+      "youtube_search_url": "https://www.youtube.com/results?search_query=Google+Gemini+CellGemma%3A+Predicting+cell+responses+to+help+accelerate+cancer+research+beginner+tutorial",
+      "tutorial_videos": []
     },
     {
       "title": "Training and Serving Multimodal LLMs in Production",
@@ -512,6 +580,8 @@
       "source": "https://www.canva.dev/blog/engineering/local-jev-multimodal-llms-in-production/",
       "video": "",
       "_source": "Canva Engineering",
+      "youtube_search_url": "https://www.youtube.com/results?search_query=Canva+Training+and+Serving+Multimodal+LLMs+in+Production+beginner+tutorial",
+      "tutorial_videos": [],
       "guide_status": "Needs tutorial"
     },
     {
@@ -527,7 +597,9 @@
       "source": "https://deepmind.google/blog/introducing-gemini-4-neon/",
       "video": "",
       "_source": "Google DeepMind",
-      "guide_status": "Needs tutorial"
+      "guide_status": "Needs tutorial",
+      "youtube_search_url": "https://www.youtube.com/results?search_query=Google+Gemini+Introducing+Gemini+4+Neon+beginner+tutorial",
+      "tutorial_videos": []
     },
     {
       "title": "Introducing Gemini 4 Live & Gemini 4 Live Translate",
@@ -542,7 +614,9 @@
       "source": "https://deepmind.google/blog/introducing-gemini-4-live-and-gemini-4-live-translate/",
       "video": "",
       "_source": "Google DeepMind",
-      "guide_status": "Needs tutorial"
+      "guide_status": "Needs tutorial",
+      "youtube_search_url": "https://www.youtube.com/results?search_query=Google+Gemini+Introducing+Gemini+4+Live+%26+Gemini+4+Live+Translate+beginner+tutorial",
+      "tutorial_videos": []
     },
     {
       "title": "Introducing Gemini 4 Hydrogen",
@@ -557,7 +631,9 @@
       "source": "https://deepmind.google/blog/introducing-gemini-4-hydrogen/",
       "video": "",
       "_source": "Google DeepMind",
-      "guide_status": "Needs tutorial"
+      "guide_status": "Needs tutorial",
+      "youtube_search_url": "https://www.youtube.com/results?search_query=Google+Gemini+Introducing+Gemini+4+Hydrogen+beginner+tutorial",
+      "tutorial_videos": []
     },
     {
       "title": "Gemini 4 Carbon is now available",
@@ -572,7 +648,9 @@
       "source": "https://deepmind.google/blog/gemini-4-carbon-is-now-available/",
       "video": "",
       "_source": "Google DeepMind",
-      "guide_status": "Needs tutorial"
+      "guide_status": "Needs tutorial",
+      "youtube_search_url": "https://www.youtube.com/results?search_query=Google+Gemini+Gemini+4+Carbon+is+now+available+beginner+tutorial",
+      "tutorial_videos": []
     },
     {
       "title": "Worker Backpressure (Part 1)",
@@ -587,6 +665,8 @@
       "source": "https://www.canva.dev/blog/engineering/worker-backpressure-part-1-how-we-taught-our-queue-workers-to-slow-down/",
       "video": "",
       "_source": "Canva Engineering",
+      "youtube_search_url": "https://www.youtube.com/results?search_query=Canva+Worker+Backpressure+%28Part+1%29+beginner+tutorial",
+      "tutorial_videos": [],
       "guide_status": "Needs tutorial"
     },
     {
@@ -602,6 +682,8 @@
       "source": "https://www.canva.dev/blog/engineering/session-revocations-at-scale/",
       "video": "",
       "_source": "Canva Engineering",
+      "youtube_search_url": "https://www.youtube.com/results?search_query=Canva+Session+revocations+at+scale+beginner+tutorial",
+      "tutorial_videos": [],
       "guide_status": "Needs tutorial"
     }
   ]
