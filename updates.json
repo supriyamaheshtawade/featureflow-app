@@ -1,8 +1,10 @@
 {
-  "lastUpdated": "2026-12-19T06:25:06Z",
+  "lastUpdated": "2026-12-19T07:05:30Z",
   "note": "Automatically collected daily from official publisher feeds. Tap Check Latest Updates in FeatureFlow to import new items. Automatic feed coverage currently includes OpenAI, Google AI/DeepMind, Canva Engineering and Meta Newsroom (Instagram mentions). Claude/Anthropic and Runway do not currently have verified official RSS feeds in this collector; their updates are not claimed to be covered. Tutorial guidance is a basic reading checklist, not an AI-generated feature tutorial. India/plan availability must be checked at the official source.",
-  "feedsChecked": 5,
-  "feedErrors": [],
+  "feedsChecked": 4,
+  "feedErrors": [
+    "Google DeepMind: ParseError"
+  ],
   "updates": [
     {
       "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
@@ -11,12 +13,13 @@
       "status": "Confirmed release",
       "importance": "Minor",
       "description": "OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them.",
-      "uses": "Read the official announcement to see how this change may fit your workflow.",
-      "steps": "1. Open the official source.\n2. Check whether the feature is available on your account and plan.\n3. Try it in the relevant app.",
+      "uses": "A detailed tutorial is not available yet. This item includes the publisher's announcement summary.",
+      "steps": "1. Read the explanation above.\\n2. Open the official source to check exact instructions and availability.\\n3. Try the feature only if it is visible in your account.",
       "availability": "India and plan availability have not been independently verified. Check the official announcement and your account.",
       "source": "https://openai.com/index/human-oversight-of-ai-research",
       "video": "",
-      "_source": "OpenAI News"
+      "_source": "OpenAI News",
+      "guide_status": "Needs tutorial"
     },
     {
       "title": "How we built Intelligent UI in ChatGPT",
@@ -25,12 +28,13 @@
       "status": "Confirmed release",
       "importance": "Minor",
       "description": "Learn how OpenAI built Intelligent UI in ChatGPT using a new response format, server-side compiler, client runtime, and platform-native renderers.",
-      "uses": "Read the official announcement to see how this change may fit your workflow.",
-      "steps": "1. Open the official source.\n2. Check whether the feature is available on your account and plan.\n3. Try it in the relevant app.",
+      "uses": "A detailed tutorial is not available yet. This item includes the publisher's announcement summary.",
+      "steps": "1. Read the explanation above.\\n2. Open the official source to check exact instructions and availability.\\n3. Try the feature only if it is visible in your account.",
       "availability": "India and plan availability have not been independently verified. Check the official announcement and your account.",
       "source": "https://openai.com/index/how-we-built-intelligent-ui",
       "video": "",
-      "_source": "OpenAI News"
+      "_source": "OpenAI News",
+      "guide_status": "Needs tutorial"
     },
     {
       "title": "Introducing GPT-Live-1.2 with full-duplex video",
@@ -39,12 +43,13 @@
       "status": "Confirmed release",
       "importance": "Major",
       "description": "GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API. It can see what you share while listening and responding to you in real time.",
-      "uses": "Read the official announcement to see how this change may fit your workflow.",
-      "steps": "1. Open the official source.\n2. Check whether the feature is available on your account and plan.\n3. Try it in the relevant app.",
+      "uses": "A detailed tutorial is not available yet. This item includes the publisher's announcement summary.",
+      "steps": "1. Read the explanation above.\\n2. Open the official source to check exact instructions and availability.\\n3. Try the feature only if it is visible in your account.",
       "availability": "India and plan availability have not been independently verified. Check the official announcement and your account.",
       "source": "https://openai.com/index/introducing-gpt-live-1-2",
       "video": "",
-      "_source": "OpenAI News"
+      "_source": "OpenAI News",
+      "guide_status": "Needs tutorial"
     },
     {
       "title": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
@@ -53,12 +58,13 @@
       "status": "Confirmed release",
       "importance": "Minor",
       "description": "Abundance Wealth Counselors leverages AI to automate paperwork, build custom tools, and catch issues before they become problems.",
-      "uses": "Read the official announcement to see how this change may fit your workflow.",
-      "steps": "1. Open the official source.\n2. Check whether the feature is available on your account and plan.\n3. Try it in the relevant app.",
+      "uses": "A detailed tutorial is not available yet. This item includes the publisher's announcement summary.",
+      "steps": "1. Read the explanation above.\\n2. Open the official source to check exact instructions and availability.\\n3. Try the feature only if it is visible in your account.",
       "availability": "India and plan availability have not been independently verified. Check the official announcement and your account.",
       "source": "https://openai.com/business/customer-stories/abundance-wealth-counselors",
       "video": "",
-      "_source": "OpenAI News"
+      "_source": "OpenAI News",
+      "guide_status": "Needs tutorial"
     },
     {
       "title": "Qodo reviews code 1.5x as fast with 50% fewer tokens",
@@ -67,12 +73,13 @@
       "status": "Confirmed release",
       "importance": "Minor",
       "description": "GPT-5.6 speeds up reviews and cuts token use compared with GPT-5.5, while GPT-6 raises the share of bug findings users act on by 20%.",
-      "uses": "Read the official announcement to see how this change may fit your workflow.",
-      "steps": "1. Open the official source.\n2. Check whether the feature is available on your account and plan.\n3. Try it in the relevant app.",
+      "uses": "A detailed tutorial is not available yet. This item includes the publisher's announcement summary.",
+      "steps": "1. Read the explanation above.\\n2. Open the official source to check exact instructions and availability.\\n3. Try the feature only if it is visible in your account.",
       "availability": "India and plan availability have not been independently verified. Check the official announcement and your account.",
       "source": "https://openai.com/business/customer-stories/qodo",
       "video": "",
-      "_source": "OpenAI News"
+      "_source": "OpenAI News",
+      "guide_status": "Needs tutorial"
     },
     {
       "title": "Market beyond your means",
@@ -81,12 +88,13 @@
       "status": "Confirmed release",
       "importance": "Minor",
       "description": "Use ChatGPT for Marketing to turn customer research into campaign briefs, on-brand emails, ads, and videos with the new Marketing plugin.",
-      "uses": "Read the official announcement to see how this change may fit your workflow.",
-      "steps": "1. Open the official source.\n2. Check whether the feature is available on your account and plan.\n3. Try it in the relevant app.",
+      "uses": "A detailed tutorial is not available yet. This item includes the publisher's announcement summary.",
+      "steps": "1. Read the explanation above.\\n2. Open the official source to check exact instructions and availability.\\n3. Try the feature only if it is visible in your account.",
       "availability": "India and plan availability have not been independently verified. Check the official announcement and your account.",
       "source": "https://openai.com/index/market-beyond-your-means",
       "video": "",
-      "_source": "OpenAI News"
+      "_source": "OpenAI News",
+      "guide_status": "Needs tutorial"
     },
     {
       "title": "Meta’s 2026 Highlights: Muse, AI Glasses, and Building a Positive AI Future",
@@ -95,12 +103,13 @@
       "status": "Confirmed release",
       "importance": "Major",
       "description": "This year, we launched Muse, the world’s first personal AI agent, introduced new AI glasses and capabilities, continued to advance our AI infrastructure, increased protections for teens, and so much more. Today, the power of personal superintelligence is available to everyone and embedded across our apps and products. The post Meta’s 2026 Highlights: Muse, AI Glasses, and Building a Positive AI Future appeared first on Meta Newsroom .",
-      "uses": "Read the official announcement to see how this change may fit your workflow.",
-      "steps": "1. Open the official source.\n2. Check whether the feature is available on your account and plan.\n3. Try it in the relevant app.",
+      "uses": "A detailed tutorial is not available yet. This item includes the publisher's announcement summary.",
+      "steps": "1. Read the explanation above.\\n2. Open the official source to check exact instructions and availability.\\n3. Try the feature only if it is visible in your account.",
       "availability": "India and plan availability have not been independently verified. Check the official announcement and your account.",
       "source": "https://about.fb.com/news/2026/12/meta-2026-highlights-ai-glasses-data-centers-muse-youth-well-being/",
       "video": "",
-      "_source": "Meta Newsroom"
+      "_source": "Meta Newsroom",
+      "guide_status": "Needs tutorial"
     },
     {
       "title": "Global post-election report",
@@ -109,12 +118,13 @@
       "status": "Confirmed release",
       "importance": "Minor",
       "description": "OpenAI reviews how ChatGPT helped voters find reliable information in 2026. The report covers efforts to curb AI misuse and protect election systems.",
-      "uses": "Read the official announcement to see how this change may fit your workflow.",
-      "steps": "1. Open the official source.\n2. Check whether the feature is available on your account and plan.\n3. Try it in the relevant app.",
+      "uses": "A detailed tutorial is not available yet. This item includes the publisher's announcement summary.",
+      "steps": "1. Read the explanation above.\\n2. Open the official source to check exact instructions and availability.\\n3. Try the feature only if it is visible in your account.",
       "availability": "India and plan availability have not been independently verified. Check the official announcement and your account.",
       "source": "https://openai.com/index/global-post-election-report",
       "video": "",
-      "_source": "OpenAI News"
+      "_source": "OpenAI News",
+      "guide_status": "Needs tutorial"
     },
     {
       "title": "PerfectTed is making AI everyone’s advantage",
@@ -123,12 +133,13 @@
       "status": "Confirmed release",
       "importance": "Minor",
       "description": "Discover how PerfectTed uses ChatGPT, Codex and the OpenAI API to unlock creativity, automate workflows and empower its team to scale a global matcha brand.",
-      "uses": "Read the official announcement to see how this change may fit your workflow.",
-      "steps": "1. Open the official source.\n2. Check whether the feature is available on your account and plan.\n3. Try it in the relevant app.",
+      "uses": "A detailed tutorial is not available yet. This item includes the publisher's announcement summary.",
+      "steps": "1. Read the explanation above.\\n2. Open the official source to check exact instructions and availability.\\n3. Try the feature only if it is visible in your account.",
       "availability": "India and plan availability have not been independently verified. Check the official announcement and your account.",
       "source": "https://openai.com/business/customer-stories/perfectted",
       "video": "",
-      "_source": "OpenAI News"
+      "_source": "OpenAI News",
+      "guide_status": "Needs tutorial"
     },
     {
       "title": "How Deutsche Telekom turns conversation into connection",
@@ -137,12 +148,13 @@
       "status": "Confirmed release",
       "importance": "Minor",
       "description": "Discover how Deutsche Telekom uses OpenAI models and Codex to build real-time AI translation into phone calls, breaking language barriers and accelerating innovation.",
-      "uses": "Read the official announcement to see how this change may fit your workflow.",
-      "steps": "1. Open the official source.\n2. Check whether the feature is available on your account and plan.\n3. Try it in the relevant app.",
+      "uses": "A detailed tutorial is not available yet. This item includes the publisher's announcement summary.",
+      "steps": "1. Read the explanation above.\\n2. Open the official source to check exact instructions and availability.\\n3. Try the feature only if it is visible in your account.",
       "availability": "India and plan availability have not been independently verified. Check the official announcement and your account.",
       "source": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
       "video": "",
-      "_source": "OpenAI News"
+      "_source": "OpenAI News",
+      "guide_status": "Needs tutorial"
     },
     {
       "title": "Advancing frontier cyber defense with Gemini Titanium",
@@ -151,12 +163,13 @@
       "status": "Confirmed release",
       "importance": "Minor",
       "description": "Official announcement. Open the source for full details.",
-      "uses": "Read the official announcement to see how this change may fit your workflow.",
-      "steps": "1. Open the official source.\n2. Check whether the feature is available on your account and plan.\n3. Try it in the relevant app.",
+      "uses": "A detailed tutorial is not available yet. This item includes the publisher's announcement summary.",
+      "steps": "1. Read the explanation above.\\n2. Open the official source to check exact instructions and availability.\\n3. Try the feature only if it is visible in your account.",
       "availability": "India and plan availability have not been independently verified. Check the official announcement and your account.",
-      "source": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/",
+      "source": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
       "video": "",
-      "_source": "Google DeepMind"
+      "_source": "Google AI",
+      "guide_status": "Needs tutorial"
     },
     {
       "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
@@ -165,12 +178,13 @@
       "status": "Confirmed release",
       "importance": "Minor",
       "description": "Official announcement. Open the source for full details.",
-      "uses": "Read the official announcement to see how this change may fit your workflow.",
-      "steps": "1. Open the official source.\n2. Check whether the feature is available on your account and plan.\n3. Try it in the relevant app.",
+      "uses": "A detailed tutorial is not available yet. This item includes the publisher's announcement summary.",
+      "steps": "1. Read the explanation above.\\n2. Open the official source to check exact instructions and availability.\\n3. Try the feature only if it is visible in your account.",
       "availability": "India and plan availability have not been independently verified. Check the official announcement and your account.",
       "source": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
       "video": "",
-      "_source": "Google DeepMind"
+      "_source": "Google DeepMind",
+      "guide_status": "Needs tutorial"
     },
     {
       "title": "Introducing the Strongest Standard for Teens on Instagram and Facebook — And Asking Our Peers to Join Us",
@@ -179,12 +193,13 @@
       "status": "Confirmed release",
       "importance": "Major",
       "description": "Today, we're starting to roll out our most significant protections to date for teens and parents on Instagram and Facebook. The post Introducing the Strongest Standard for Teens on Instagram and Facebook — And Asking Our Peers to Join Us appeared first on Meta Newsroom .",
-      "uses": "Read the official announcement to see how this change may fit your workflow.",
-      "steps": "1. Open the official source.\n2. Check whether the feature is available on your account and plan.\n3. Try it in the relevant app.",
+      "uses": "A detailed tutorial is not available yet. This item includes the publisher's announcement summary.",
+      "steps": "1. Read the explanation above.\\n2. Open the official source to check exact instructions and availability.\\n3. Try the feature only if it is visible in your account.",
       "availability": "India and plan availability have not been independently verified. Check the official announcement and your account.",
       "source": "https://about.fb.com/news/2026/12/introducing-strongest-standard-teens-instagram-and-facebook/",
       "video": "",
-      "_source": "Meta Newsroom"
+      "_source": "Meta Newsroom",
+      "guide_status": "Needs tutorial"
     },
     {
       "title": "Disrupting the Connectivity Behind Myanmar-Based Scam Centers",
@@ -193,12 +208,13 @@
       "status": "Confirmed release",
       "importance": "Minor",
       "description": "Meta worked with leading tech companies, the Royal Thai Police, the FBI, and other partners to disrupt criminal scam centers around the world. The post Disrupting the Connectivity Behind Myanmar-Based Scam Centers appeared first on Meta Newsroom .",
-      "uses": "Read the official announcement to see how this change may fit your workflow.",
-      "steps": "1. Open the official source.\n2. Check whether the feature is available on your account and plan.\n3. Try it in the relevant app.",
+      "uses": "A detailed tutorial is not available yet. This item includes the publisher's announcement summary.",
+      "steps": "1. Read the explanation above.\\n2. Open the official source to check exact instructions and availability.\\n3. Try the feature only if it is visible in your account.",
       "availability": "India and plan availability have not been independently verified. Check the official announcement and your account.",
       "source": "https://about.fb.com/news/2026/12/disrupting-the-connectivity-behind-myanmar-based-scam-center/",
       "video": "",
-      "_source": "Meta Newsroom"
+      "_source": "Meta Newsroom",
+      "guide_status": "Needs tutorial"
     },
     {
       "title": "Muse is Now in India and Connects People with the Brands they Love and Use Daily",
@@ -207,12 +223,13 @@
       "status": "Confirmed release",
       "importance": "Major",
       "description": "Connectors and Website Experiences Available At Launch. The post Muse is Now in India and Connects People with the Brands they Love and Use Daily appeared first on Meta Newsroom .",
-      "uses": "Read the official announcement to see how this change may fit your workflow.",
-      "steps": "1. Open the official source.\n2. Check whether the feature is available on your account and plan.\n3. Try it in the relevant app.",
+      "uses": "A detailed tutorial is not available yet. This item includes the publisher's announcement summary.",
+      "steps": "1. Read the explanation above.\\n2. Open the official source to check exact instructions and availability.\\n3. Try the feature only if it is visible in your account.",
       "availability": "India and plan availability have not been independently verified. Check the official announcement and your account.",
       "source": "https://about.fb.com/news/2026/12/muse-is-now-in-india-and-connects-people-with-the-brands-they-love-and-use-daily/",
       "video": "",
-      "_source": "Meta Newsroom"
+      "_source": "Meta Newsroom",
+      "guide_status": "Needs tutorial"
     },
     {
       "title": "Muse Is Now Available in India: The World’s First Personal AI Agent Built for Everyone",
@@ -221,12 +238,13 @@
       "status": "Confirmed release",
       "importance": "Major",
       "description": "Muse, Meta’s personal AI agent is now available in India. The post Muse Is Now Available in India: The World’s First Personal AI Agent Built for Everyone appeared first on Meta Newsroom .",
-      "uses": "Read the official announcement to see how this change may fit your workflow.",
-      "steps": "1. Open the official source.\n2. Check whether the feature is available on your account and plan.\n3. Try it in the relevant app.",
+      "uses": "A detailed tutorial is not available yet. This item includes the publisher's announcement summary.",
+      "steps": "1. Read the explanation above.\\n2. Open the official source to check exact instructions and availability.\\n3. Try the feature only if it is visible in your account.",
       "availability": "India and plan availability have not been independently verified. Check the official announcement and your account.",
       "source": "https://about.fb.com/news/2026/12/muse-is-now-available-in-india-the-worlds-first-personal-ai-agent-built-for-everyone/",
       "video": "",
-      "_source": "Meta Newsroom"
+      "_source": "Meta Newsroom",
+      "guide_status": "Needs tutorial"
     },
     {
       "title": "Dynamic Weird Machine Programming",
@@ -235,12 +253,13 @@
       "status": "Confirmed release",
       "importance": "Minor",
       "description": "OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought.",
-      "uses": "Read the official announcement to see how this change may fit your workflow.",
-      "steps": "1. Open the official source.\n2. Check whether the feature is available on your account and plan.\n3. Try it in the relevant app.",
+      "uses": "A detailed tutorial is not available yet. This item includes the publisher's announcement summary.",
+      "steps": "1. Read the explanation above.\\n2. Open the official source to check exact instructions and availability.\\n3. Try the feature only if it is visible in your account.",
       "availability": "India and plan availability have not been independently verified. Check the official announcement and your account.",
       "source": "https://openai.com/index/dynamic-weird-machine-programming",
       "video": "",
-      "_source": "OpenAI News"
+      "_source": "OpenAI News",
+      "guide_status": "Needs tutorial"
     },
     {
       "title": "AI use is accelerating. So is the gap between companies.",
@@ -249,12 +268,13 @@
       "status": "Confirmed release",
       "importance": "Minor",
       "description": "Enterprise AI use more than doubled in 2026, and agents spread across industries. See how frontier firms work with AI and how to prepare for agentic enterprises in 2027.",
-      "uses": "Read the official announcement to see how this change may fit your workflow.",
-      "steps": "1. Open the official source.\n2. Check whether the feature is available on your account and plan.\n3. Try it in the relevant app.",
+      "uses": "A detailed tutorial is not available yet. This item includes the publisher's announcement summary.",
+      "steps": "1. Read the explanation above.\\n2. Open the official source to check exact instructions and availability.\\n3. Try the feature only if it is visible in your account.",
       "availability": "India and plan availability have not been independently verified. Check the official announcement and your account.",
       "source": "https://openai.com/index/enterprise-ai-in-2027",
       "video": "",
-      "_source": "OpenAI News"
+      "_source": "OpenAI News",
+      "guide_status": "Needs tutorial"
     },
     {
       "title": "How Meesho lets AI clear low-risk pull requests",
@@ -263,12 +283,13 @@
       "status": "Confirmed release",
       "importance": "Minor",
       "description": "Built with GPT‑6.1 Sol and the Codex SDK, Meesho’s code review system checks for proven bugs and flags higher-risk changes for human review.",
-      "uses": "Read the official announcement to see how this change may fit your workflow.",
-      "steps": "1. Open the official source.\n2. Check whether the feature is available on your account and plan.\n3. Try it in the relevant app.",
+      "uses": "A detailed tutorial is not available yet. This item includes the publisher's announcement summary.",
+      "steps": "1. Read the explanation above.\\n2. Open the official source to check exact instructions and availability.\\n3. Try the feature only if it is visible in your account.",
       "availability": "India and plan availability have not been independently verified. Check the official announcement and your account.",
       "source": "https://openai.com/business/customer-stories/meesho-code-review-codex",
       "video": "",
-      "_source": "OpenAI News"
+      "_source": "OpenAI News",
+      "guide_status": "Needs tutorial"
     },
     {
       "title": "How Gemini 4 is helping scientists accelerate their research",
@@ -277,12 +298,13 @@
       "status": "Confirmed release",
       "importance": "Minor",
       "description": "Official announcement. Open the source for full details.",
-      "uses": "Read the official announcement to see how this change may fit your workflow.",
-      "steps": "1. Open the official source.\n2. Check whether the feature is available on your account and plan.\n3. Try it in the relevant app.",
+      "uses": "A detailed tutorial is not available yet. This item includes the publisher's announcement summary.",
+      "steps": "1. Read the explanation above.\\n2. Open the official source to check exact instructions and availability.\\n3. Try the feature only if it is visible in your account.",
       "availability": "India and plan availability have not been independently verified. Check the official announcement and your account.",
-      "source": "https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/",
+      "source": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/",
       "video": "",
-      "_source": "Google DeepMind"
+      "_source": "Google AI",
+      "guide_status": "Needs tutorial"
     },
     {
       "title": "Gemini Decision 2: A frontier decision model",
@@ -291,12 +313,13 @@
       "status": "Confirmed release",
       "importance": "Minor",
       "description": "Official announcement. Open the source for full details.",
-      "uses": "Read the official announcement to see how this change may fit your workflow.",
-      "steps": "1. Open the official source.\n2. Check whether the feature is available on your account and plan.\n3. Try it in the relevant app.",
+      "uses": "A detailed tutorial is not available yet. This item includes the publisher's announcement summary.",
+      "steps": "1. Read the explanation above.\\n2. Open the official source to check exact instructions and availability.\\n3. Try the feature only if it is visible in your account.",
       "availability": "India and plan availability have not been independently verified. Check the official announcement and your account.",
       "source": "https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model/",
       "video": "",
-      "_source": "Google DeepMind"
+      "_source": "Google DeepMind",
+      "guide_status": "Needs tutorial"
     },
     {
       "title": "Meet Skydive",
@@ -305,12 +328,13 @@
       "status": "Confirmed release",
       "importance": "Minor",
       "description": "Skydive lets ChatGPT see and operate your Mac in real time. Give it typed or voice instructions and guide it while it works.",
-      "uses": "Read the official announcement to see how this change may fit your workflow.",
-      "steps": "1. Open the official source.\n2. Check whether the feature is available on your account and plan.\n3. Try it in the relevant app.",
+      "uses": "A detailed tutorial is not available yet. This item includes the publisher's announcement summary.",
+      "steps": "1. Read the explanation above.\\n2. Open the official source to check exact instructions and availability.\\n3. Try the feature only if it is visible in your account.",
       "availability": "India and plan availability have not been independently verified. Check the official announcement and your account.",
       "source": "https://openai.com/index/meet-skydive",
       "video": "",
-      "_source": "OpenAI News"
+      "_source": "OpenAI News",
+      "guide_status": "Needs tutorial"
     },
     {
       "title": "Preserving human understanding in the age of superintelligence",
@@ -319,12 +343,13 @@
       "status": "Confirmed release",
       "importance": "Minor",
       "description": "OpenAI outlines how it plans to keep AI research under human direction and why it will not pursue full recursive self-improvement.",
-      "uses": "Read the official announcement to see how this change may fit your workflow.",
-      "steps": "1. Open the official source.\n2. Check whether the feature is available on your account and plan.\n3. Try it in the relevant app.",
+      "uses": "A detailed tutorial is not available yet. This item includes the publisher's announcement summary.",
+      "steps": "1. Read the explanation above.\\n2. Open the official source to check exact instructions and availability.\\n3. Try the feature only if it is visible in your account.",
       "availability": "India and plan availability have not been independently verified. Check the official announcement and your account.",
       "source": "https://openai.com/index/preserving-human-understanding",
       "video": "",
-      "_source": "OpenAI News"
+      "_source": "OpenAI News",
+      "guide_status": "Needs tutorial"
     },
     {
       "title": "Is insurance the answer?",
@@ -333,12 +358,13 @@
       "status": "Confirmed release",
       "importance": "Minor",
       "description": "Dean Ball explores how insurers could use independent assessments to price the risk of losing control of frontier AI agents inside research labs.",
-      "uses": "Read the official announcement to see how this change may fit your workflow.",
-      "steps": "1. Open the official source.\n2. Check whether the feature is available on your account and plan.\n3. Try it in the relevant app.",
+      "uses": "A detailed tutorial is not available yet. This item includes the publisher's announcement summary.",
+      "steps": "1. Read the explanation above.\\n2. Open the official source to check exact instructions and availability.\\n3. Try the feature only if it is visible in your account.",
       "availability": "India and plan availability have not been independently verified. Check the official announcement and your account.",
       "source": "https://openai.com/index/is-insurance-the-answer",
       "video": "",
-      "_source": "OpenAI News"
+      "_source": "OpenAI News",
+      "guide_status": "Needs tutorial"
     },
     {
       "title": "How teams across MIXI build software with Codex",
@@ -347,12 +373,13 @@
       "status": "Confirmed release",
       "importance": "Minor",
       "description": "MIXI uses Codex to test mobile games and build tools across teams. One employee who had never coded connected a robot to a sensor for a trial in about a week.",
-      "uses": "Read the official announcement to see how this change may fit your workflow.",
-      "steps": "1. Open the official source.\n2. Check whether the feature is available on your account and plan.\n3. Try it in the relevant app.",
+      "uses": "A detailed tutorial is not available yet. This item includes the publisher's announcement summary.",
+      "steps": "1. Read the explanation above.\\n2. Open the official source to check exact instructions and availability.\\n3. Try the feature only if it is visible in your account.",
       "availability": "India and plan availability have not been independently verified. Check the official announcement and your account.",
       "source": "https://openai.com/business/customer-stories/mixi-codex",
       "video": "",
-      "_source": "OpenAI News"
+      "_source": "OpenAI News",
+      "guide_status": "Needs tutorial"
     },
     {
       "title": "AlphaFold Kinome: Mapping the internal wiring of the cell",
@@ -361,12 +388,13 @@
       "status": "Confirmed release",
       "importance": "Minor",
       "description": "AlphaFold Kinome uses 3D protein structure to map how cells send signals across six species.",
-      "uses": "Read the official announcement to see how this change may fit your workflow.",
-      "steps": "1. Open the official source.\n2. Check whether the feature is available on your account and plan.\n3. Try it in the relevant app.",
+      "uses": "A detailed tutorial is not available yet. This item includes the publisher's announcement summary.",
+      "steps": "1. Read the explanation above.\\n2. Open the official source to check exact instructions and availability.\\n3. Try the feature only if it is visible in your account.",
       "availability": "India and plan availability have not been independently verified. Check the official announcement and your account.",
       "source": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
       "video": "",
-      "_source": "Google DeepMind"
+      "_source": "Google DeepMind",
+      "guide_status": "Needs tutorial"
     },
     {
       "title": "Instagram Launches a Real-Time Microdrama, Celebrating the Connections Behind Creative Collaboration",
@@ -375,12 +403,13 @@
       "status": "Confirmed release",
       "importance": "Major",
       "description": "Today Instagram released its second microdrama series in India. The series is aimed at highlighting how connections often prompt people to take creative chances. The post Instagram Launches a Real-Time Microdrama, Celebrating the Connections Behind Creative Collaboration appeared first on Meta Newsroom .",
-      "uses": "Read the official announcement to see how this change may fit your workflow.",
-      "steps": "1. Open the official source.\n2. Check whether the feature is available on your account and plan.\n3. Try it in the relevant app.",
+      "uses": "A detailed tutorial is not available yet. This item includes the publisher's announcement summary.",
+      "steps": "1. Read the explanation above.\\n2. Open the official source to check exact instructions and availability.\\n3. Try the feature only if it is visible in your account.",
       "availability": "India and plan availability have not been independently verified. Check the official announcement and your account.",
       "source": "https://about.fb.com/news/2026/12/instagram-launches-a-real-time-microdrama-celebrating-the-connections-behind-creative-collaboration/",
       "video": "",
-      "_source": "Meta Newsroom"
+      "_source": "Meta Newsroom",
+      "guide_status": "Needs tutorial"
     },
     {
       "title": "Try your Google AI Ultra plan in eligible coding agents",
@@ -389,12 +418,13 @@
       "status": "Confirmed release",
       "importance": "Minor",
       "description": "Official announcement. Open the source for full details.",
-      "uses": "Read the official announcement to see how this change may fit your workflow.",
-      "steps": "1. Open the official source.\n2. Check whether the feature is available on your account and plan.\n3. Try it in the relevant app.",
+      "uses": "A detailed tutorial is not available yet. This item includes the publisher's announcement summary.",
+      "steps": "1. Read the explanation above.\\n2. Open the official source to check exact instructions and availability.\\n3. Try the feature only if it is visible in your account.",
       "availability": "India and plan availability have not been independently verified. Check the official announcement and your account.",
       "source": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
       "video": "",
-      "_source": "Google AI"
+      "_source": "Google AI",
+      "guide_status": "Needs tutorial"
     },
     {
       "title": "Introducing ReelTalk: Jimmy Rees asks what shapes your Instagram algorithms",
@@ -403,12 +433,13 @@
       "status": "Confirmed release",
       "importance": "Major",
       "description": "In a new Instagram video podcast series, Jimmy Rees put people’s questions about algorithms to Instagram's VP of Product, Tessa Lyons. The post Introducing ReelTalk: Jimmy Rees asks what shapes your Instagram algorithms appeared first on Meta Newsroom .",
-      "uses": "Read the official announcement to see how this change may fit your workflow.",
-      "steps": "1. Open the official source.\n2. Check whether the feature is available on your account and plan.\n3. Try it in the relevant app.",
+      "uses": "A detailed tutorial is not available yet. This item includes the publisher's announcement summary.",
+      "steps": "1. Read the explanation above.\\n2. Open the official source to check exact instructions and availability.\\n3. Try the feature only if it is visible in your account.",
       "availability": "India and plan availability have not been independently verified. Check the official announcement and your account.",
       "source": "https://about.fb.com/news/2026/12/introducing-reeltalk-jimmy-rees-asks-what-shapes-your-instagram-algorithms/",
       "video": "",
-      "_source": "Meta Newsroom"
+      "_source": "Meta Newsroom",
+      "guide_status": "Needs tutorial"
     },
     {
       "title": "Create and edit images in Search with Nano Banana 3, our best image model yet.",
@@ -417,12 +448,13 @@
       "status": "Confirmed release",
       "importance": "Minor",
       "description": "Official announcement. Open the source for full details.",
-      "uses": "Read the official announcement to see how this change may fit your workflow.",
-      "steps": "1. Open the official source.\n2. Check whether the feature is available on your account and plan.\n3. Try it in the relevant app.",
+      "uses": "A detailed tutorial is not available yet. This item includes the publisher's announcement summary.",
+      "steps": "1. Read the explanation above.\\n2. Open the official source to check exact instructions and availability.\\n3. Try the feature only if it is visible in your account.",
       "availability": "India and plan availability have not been independently verified. Check the official announcement and your account.",
       "source": "https://blog.google/products-and-platforms/products/search/nano-banana-3-search/",
       "video": "",
-      "_source": "Google AI"
+      "_source": "Google AI",
+      "guide_status": "Needs tutorial"
     },
     {
       "title": "Introducing Gemini Helium",
@@ -431,12 +463,13 @@
       "status": "Confirmed release",
       "importance": "Major",
       "description": "Official announcement. Open the source for full details.",
-      "uses": "Read the official announcement to see how this change may fit your workflow.",
-      "steps": "1. Open the official source.\n2. Check whether the feature is available on your account and plan.\n3. Try it in the relevant app.",
+      "uses": "A detailed tutorial is not available yet. This item includes the publisher's announcement summary.",
+      "steps": "1. Read the explanation above.\\n2. Open the official source to check exact instructions and availability.\\n3. Try the feature only if it is visible in your account.",
       "availability": "India and plan availability have not been independently verified. Check the official announcement and your account.",
       "source": "https://deepmind.google/blog/introducing-gemini-helium/",
       "video": "",
-      "_source": "Google DeepMind"
+      "_source": "Google DeepMind",
+      "guide_status": "Needs tutorial"
     },
     {
       "title": "Introducing mid-conversation instructions in the Gemini API",
@@ -445,12 +478,13 @@
       "status": "Confirmed release",
       "importance": "Major",
       "description": "Official announcement. Open the source for full details.",
-      "uses": "Read the official announcement to see how this change may fit your workflow.",
-      "steps": "1. Open the official source.\n2. Check whether the feature is available on your account and plan.\n3. Try it in the relevant app.",
+      "uses": "A detailed tutorial is not available yet. This item includes the publisher's announcement summary.",
+      "steps": "1. Read the explanation above.\\n2. Open the official source to check exact instructions and availability.\\n3. Try the feature only if it is visible in your account.",
       "availability": "India and plan availability have not been independently verified. Check the official announcement and your account.",
       "source": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
       "video": "",
-      "_source": "Google AI"
+      "_source": "Google AI",
+      "guide_status": "Needs tutorial"
     },
     {
       "title": "CellGemma: Predicting cell responses to help accelerate cancer research",
@@ -459,12 +493,13 @@
       "status": "Confirmed release",
       "importance": "Minor",
       "description": "Official announcement. Open the source for full details.",
-      "uses": "Read the official announcement to see how this change may fit your workflow.",
-      "steps": "1. Open the official source.\n2. Check whether the feature is available on your account and plan.\n3. Try it in the relevant app.",
+      "uses": "A detailed tutorial is not available yet. This item includes the publisher's announcement summary.",
+      "steps": "1. Read the explanation above.\\n2. Open the official source to check exact instructions and availability.\\n3. Try the feature only if it is visible in your account.",
       "availability": "India and plan availability have not been independently verified. Check the official announcement and your account.",
       "source": "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/",
       "video": "",
-      "_source": "Google DeepMind"
+      "_source": "Google DeepMind",
+      "guide_status": "Needs tutorial"
     },
     {
       "title": "Training and Serving Multimodal LLMs in Production",
@@ -473,12 +508,13 @@
       "status": "Confirmed release",
       "importance": "Minor",
       "description": "Canva’s 4B vision-language model performs 30+ content and quality checks on 100k+ images a day. Here’s how we trained and served it to return probabilities for each check, cut LLM costs by 85%, and reduced p50 production latency from 3.5 s to 240 ms.",
-      "uses": "Read the official announcement to see how this change may fit your workflow.",
-      "steps": "1. Open the official source.\n2. Check whether the feature is available on your account and plan.\n3. Try it in the relevant app.",
+      "uses": "A detailed tutorial is not available yet. This item includes the publisher's announcement summary.",
+      "steps": "1. Read the explanation above.\\n2. Open the official source to check exact instructions and availability.\\n3. Try the feature only if it is visible in your account.",
       "availability": "India and plan availability have not been independently verified. Check the official announcement and your account.",
       "source": "https://www.canva.dev/blog/engineering/local-jev-multimodal-llms-in-production/",
       "video": "",
-      "_source": "Canva Engineering"
+      "_source": "Canva Engineering",
+      "guide_status": "Needs tutorial"
     },
     {
       "title": "Introducing Gemini 4 Neon",
@@ -487,12 +523,13 @@
       "status": "Confirmed release",
       "importance": "Major",
       "description": "Official announcement. Open the source for full details.",
-      "uses": "Read the official announcement to see how this change may fit your workflow.",
-      "steps": "1. Open the official source.\n2. Check whether the feature is available on your account and plan.\n3. Try it in the relevant app.",
+      "uses": "A detailed tutorial is not available yet. This item includes the publisher's announcement summary.",
+      "steps": "1. Read the explanation above.\\n2. Open the official source to check exact instructions and availability.\\n3. Try the feature only if it is visible in your account.",
       "availability": "India and plan availability have not been independently verified. Check the official announcement and your account.",
       "source": "https://deepmind.google/blog/introducing-gemini-4-neon/",
       "video": "",
-      "_source": "Google DeepMind"
+      "_source": "Google DeepMind",
+      "guide_status": "Needs tutorial"
     },
     {
       "title": "Introducing Gemini 4 Live & Gemini 4 Live Translate",
@@ -501,12 +538,13 @@
       "status": "Confirmed release",
       "importance": "Major",
       "description": "Official announcement. Open the source for full details.",
-      "uses": "Read the official announcement to see how this change may fit your workflow.",
-      "steps": "1. Open the official source.\n2. Check whether the feature is available on your account and plan.\n3. Try it in the relevant app.",
+      "uses": "A detailed tutorial is not available yet. This item includes the publisher's announcement summary.",
+      "steps": "1. Read the explanation above.\\n2. Open the official source to check exact instructions and availability.\\n3. Try the feature only if it is visible in your account.",
       "availability": "India and plan availability have not been independently verified. Check the official announcement and your account.",
       "source": "https://deepmind.google/blog/introducing-gemini-4-live-and-gemini-4-live-translate/",
       "video": "",
-      "_source": "Google DeepMind"
+      "_source": "Google DeepMind",
+      "guide_status": "Needs tutorial"
     },
     {
       "title": "Introducing Gemini 4 Hydrogen",
@@ -515,12 +553,13 @@
       "status": "Confirmed release",
       "importance": "Major",
       "description": "Official announcement. Open the source for full details.",
-      "uses": "Read the official announcement to see how this change may fit your workflow.",
-      "steps": "1. Open the official source.\n2. Check whether the feature is available on your account and plan.\n3. Try it in the relevant app.",
+      "uses": "A detailed tutorial is not available yet. This item includes the publisher's announcement summary.",
+      "steps": "1. Read the explanation above.\\n2. Open the official source to check exact instructions and availability.\\n3. Try the feature only if it is visible in your account.",
       "availability": "India and plan availability have not been independently verified. Check the official announcement and your account.",
       "source": "https://deepmind.google/blog/introducing-gemini-4-hydrogen/",
       "video": "",
-      "_source": "Google DeepMind"
+      "_source": "Google DeepMind",
+      "guide_status": "Needs tutorial"
     },
     {
       "title": "Gemini 4 Carbon is now available",
@@ -529,12 +568,13 @@
       "status": "Confirmed release",
       "importance": "Major",
       "description": "Official announcement. Open the source for full details.",
-      "uses": "Read the official announcement to see how this change may fit your workflow.",
-      "steps": "1. Open the official source.\n2. Check whether the feature is available on your account and plan.\n3. Try it in the relevant app.",
+      "uses": "A detailed tutorial is not available yet. This item includes the publisher's announcement summary.",
+      "steps": "1. Read the explanation above.\\n2. Open the official source to check exact instructions and availability.\\n3. Try the feature only if it is visible in your account.",
       "availability": "India and plan availability have not been independently verified. Check the official announcement and your account.",
       "source": "https://deepmind.google/blog/gemini-4-carbon-is-now-available/",
       "video": "",
-      "_source": "Google DeepMind"
+      "_source": "Google DeepMind",
+      "guide_status": "Needs tutorial"
     },
     {
       "title": "Worker Backpressure (Part 1)",
@@ -543,12 +583,13 @@
       "status": "Confirmed release",
       "importance": "Minor",
       "description": "How we taught Canva's queue workers to slow down when dependencies fail, then speed back up on their own.",
-      "uses": "Read the official announcement to see how this change may fit your workflow.",
-      "steps": "1. Open the official source.\n2. Check whether the feature is available on your account and plan.\n3. Try it in the relevant app.",
+      "uses": "A detailed tutorial is not available yet. This item includes the publisher's announcement summary.",
+      "steps": "1. Read the explanation above.\\n2. Open the official source to check exact instructions and availability.\\n3. Try the feature only if it is visible in your account.",
       "availability": "India and plan availability have not been independently verified. Check the official announcement and your account.",
       "source": "https://www.canva.dev/blog/engineering/worker-backpressure-part-1-how-we-taught-our-queue-workers-to-slow-down/",
       "video": "",
-      "_source": "Canva Engineering"
+      "_source": "Canva Engineering",
+      "guide_status": "Needs tutorial"
     },
     {
       "title": "Session revocations at scale",
@@ -557,12 +598,13 @@
       "status": "Confirmed release",
       "importance": "Minor",
       "description": "How Canva keeps hundreds of millions of user sessions fast and secure",
-      "uses": "Read the official announcement to see how this change may fit your workflow.",
-      "steps": "1. Open the official source.\n2. Check whether the feature is available on your account and plan.\n3. Try it in the relevant app.",
+      "uses": "A detailed tutorial is not available yet. This item includes the publisher's announcement summary.",
+      "steps": "1. Read the explanation above.\\n2. Open the official source to check exact instructions and availability.\\n3. Try the feature only if it is visible in your account.",
       "availability": "India and plan availability have not been independently verified. Check the official announcement and your account.",
       "source": "https://www.canva.dev/blog/engineering/session-revocations-at-scale/",
       "video": "",
-      "_source": "Canva Engineering"
+      "_source": "Canva Engineering",
+      "guide_status": "Needs tutorial"
     }
   ]
 }
