@@ -184,14 +184,40 @@ body.dark .btn:not(.primary),body.dark .iconbtn{background:var(--panel);color:va
 <label>YouTube / tutorial video URL (optional)<input class="field full" name="video" type="url" placeholder="https://www.youtube.com/watch?v=…"></label>
 <label>Personal notes<textarea class="field full" name="notes" placeholder="Your notes…"></textarea></label>
 <div class="actions"><button class="btn primary" type="submit">Save feature</button><button class="btn" type="button" id="cancelModal">Cancel</button></div></form></div></div>
-<div class="modalback" id="detailBack"><div class="modal"><div class="sectionhead"><h2 id="detailTitle">Feature guide</h2><button class="iconbtn" id="closeDetail">×</button></div><div id="detailContent"></div></div></div>
+<div class="modalback" id="customAppBack"><div class="modal"><div class="sectionhead"><h2>Add a custom app</h2><button class="iconbtn" id="closeCustomApp" type="button">×</button></div><p class="muted">Add any AI app or platform you want to follow.</p><form id="customAppForm" class="formgrid"><label>App or platform name<input class="field full" id="customAppName" name="appName" required maxlength="60" placeholder="e.g. ElevenLabs"></label><div class="actions"><button class="btn primary" type="submit">Add to my apps</button><button class="btn" id="cancelCustomApp" type="button">Cancel</button></div></form></div></div>\n<div class="modalback" id="detailBack"><div class="modal"><div class="sectionhead"><h2 id="detailTitle">Feature guide</h2><button class="iconbtn" id="closeDetail">×</button></div><div id="detailContent"></div></div></div>
 <div class="toast" id="toast"></div>
 <script>
 const DEFAULT_APPS=['ChatGPT','Canva','Runway','Claude','Instagram','Google Gemini'];
 const KEY='featureflow-v2';
+function normalizeData(raw){
+ const base={apps:[...DEFAULT_APPS],features:[],notices:[],dark:false};
+ const value=raw&&typeof raw==='object'&&!Array.isArray(raw)?raw:{};
+ const apps=Array.isArray(value.apps)?value.apps.filter(a=>typeof a==='string'&&a.trim()).map(a=>a.trim()):base.apps;
+ const uniqueApps=[...new Map(apps.map(a=>[a.toLowerCase(),a])).values()];
+ return {...base,...value,apps:uniqueApps,features:Array.isArray(value.features)?value.features.filter(f=>f&&typeof f==='object'):[],notices:Array.isArray(value.notices)?value.notices.filter(n=>n&&typeof n==='object'):[],dark:!!value.dark};
+}
 let data=load(),editingId=null;
-function load(){try{return JSON.parse(localStorage.getItem(KEY))||{apps:DEFAULT_APPS,features:[],notices:[],dark:false}}catch(e){return{apps:DEFAULT_APPS,features:[],notices:[],dark:false}}}
-function save(){localStorage.setItem(KEY,JSON.stringify(data));render()}
+function load(){try{return normalizeData(JSON.parse(localStorage.getItem(KEY)))}catch(e){return normalizeData(null)}}
+function save(){
+ data=normalizeData(data);
+ try{localStorage.setItem(KEY,JSON.stringify(data))}
+ catch(error){console.error('FeatureFlow could not save locally:',error);toast('Browser storage is unavailable. Export your data and check browser settings.')}
+ render();
+}
+function addApp(name){
+ const app=String(name||'').trim().replace(/\\s+/g,' ');
+ if(!app){toast('Enter an app name first');return false}
+ if(data.apps.some(a=>a.toLowerCase()===app.toLowerCase())){toast(app+' is already in your workspace');return false}
+ data.apps.push(app);save();toast(app+' added to your workspace');return true;
+}
+function removeApp(name){
+ const app=String(name||'');
+ if(!data.apps.some(a=>a===app)){toast('This app is not in your followed list');return}
+ if(!confirm('Remove '+app+' from your followed apps? Saved feature notes and learning progress will be kept.'))return;
+ data.apps=data.apps.filter(a=>a!==app);
+ if(document.getElementById('filterApp').value===app)document.getElementById('filterApp').value='';
+ save();toast(app+' removed. Your saved guides were kept.');
+}
 function id(){return Date.now().toString(36)+Math.random().toString(36).slice(2,7)}
 function esc(s=''){return String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))}
 function toast(s){let t=document.getElementById('toast');t.textContent=s;t.classList.add('show');setTimeout(()=>t.classList.remove('show'),2400)}
@@ -267,7 +293,16 @@ function closeFeature(){document.getElementById('modalBack').classList.remove('o
 ['addFeatureTop','addFeatureQuick','addFeatureLearning'].forEach(k=>document.getElementById(k).addEventListener('click',()=>openFeature()));
 document.getElementById('closeModal').onclick=closeFeature;document.getElementById('cancelModal').onclick=closeFeature;
 document.getElementById('featureForm').onsubmit=e=>{e.preventDefault();let f=Object.fromEntries(new FormData(e.target).entries()),old=data.features.find(x=>x.id===editingId);Object.assign(f,{id:editingId||id(),created:old?.created||Date.now(),bookmarked:old?.bookmarked||false,progress:old?.progress||'Not started'});if(old)data.features=data.features.map(x=>x.id===editingId?f:x);else data.features.unshift(f);closeFeature();save();toast('Feature saved')};
-document.addEventListener('click',e=>{let b=e.target.closest('button');if(!b)return;if(b.dataset.book){let f=data.features.find(x=>x.id===b.dataset.book);f.bookmarked=!f.bookmarked;save();toast(f.bookmarked?'Bookmarked':'Bookmark removed')}if(b.dataset.edit){let f=data.features.find(x=>x.id===b.dataset.edit);openFeature(f)}if(b.dataset.detail){let f=data.features.find(x=>x.id===b.dataset.detail);showDetail(f)}if(b.dataset.progress){let f=data.features.find(x=>x.id===b.dataset.progress),opts=['Not started','In progress','Completed'];f.progress=opts[(opts.indexOf(f.progress||'Not started')+1)%3];save();toast('Progress: '+f.progress)}if(b.dataset.removeapp){data.apps=data.apps.filter(a=>a!==b.dataset.removeapp);save();toast('App removed')}if(b.dataset.addpreset){let a=b.dataset.addpreset;if(!data.apps.includes(a)){data.apps.push(a);save();toast(a+' added to your workspace')}else toast(a+' is already followed')}if(b.dataset.appfilter){go('updates');document.getElementById('filterApp').value=b.dataset.appfilter;render();toast('Showing '+b.dataset.appfilter+' updates')}});
+document.addEventListener('click',e=>{
+ const b=e.target.closest('button');if(!b)return;
+ if(b.dataset.removeapp!==undefined){e.preventDefault();removeApp(b.dataset.removeapp);return}
+ if(b.dataset.addpreset!==undefined){e.preventDefault();addApp(b.dataset.addpreset);return}
+ if(b.dataset.book){const f=data.features.find(x=>x.id===b.dataset.book);if(!f)return;f.bookmarked=!f.bookmarked;save();toast(f.bookmarked?'Bookmarked':'Bookmark removed');return}
+ if(b.dataset.edit){const f=data.features.find(x=>x.id===b.dataset.edit);if(f)openFeature(f);return}
+ if(b.dataset.detail){const f=data.features.find(x=>x.id===b.dataset.detail);if(f)showDetail(f);return}
+ if(b.dataset.progress){const f=data.features.find(x=>x.id===b.dataset.progress);if(!f)return;const opts=['Not started','In progress','Completed'];f.progress=opts[(opts.indexOf(f.progress||'Not started')+1)%3];save();toast('Progress: '+f.progress);return}
+ if(b.dataset.appfilter){go('updates');document.getElementById('filterApp').value=b.dataset.appfilter;render();toast('Showing '+b.dataset.appfilter+' updates')}
+});
 document.addEventListener('click',e=>{const b=e.target.closest('[data-explore-detail]');if(!b)return;const x=explorerItems.find((v,i)=>(v.id||v.source||String(i))===b.dataset.exploreDetail);if(!x)return;showExplorerDetail(x)});
 function showExplorerDetail(x){
  const search='https://www.youtube.com/results?search_query='+encodeURIComponent((x.company||'AI')+' '+x.title+' tutorial how to use');
@@ -282,7 +317,11 @@ let section=(title,txt)=>txt?'<h3>'+title+'</h3><p>'+esc(txt).replace(/\\n/g,'<b
 document.getElementById('detailContent').innerHTML=statusTag(f.status)+' <span class="tag">'+esc(f.app)+'</span> <span class="tag">'+esc(f.guide_status||'Guide status not specified')+'</span><p class="muted">'+esc(f.date||'Date not specified')+' · '+esc(f.availability||'Availability not specified')+'</p>'+section('Simple explanation',f.description)+section('What changed',f.what_changed)+section('How you can use it',f.uses)+section('Beginner steps',f.steps)+section('Try this example',f.example_prompt)+(!f.what_changed&&!f.uses&&!f.steps&&!f.example_prompt?'<p class="muted">A practical tutorial has not been prepared for this update yet. We will show learning sections when verified guidance is available.</p>':'')+video+videoSection+section('Your notes',f.notes)+(f.source?'<p><a href="'+esc(f.source)+'" target="_blank" rel="noopener">Official source ↗</a></p>':'')+'<div class="actions"><button class="btn primary" id="detailProgress">Mark learning progress</button><button class="btn" id="detailEdit">Edit guide</button></div>';
 document.getElementById('detailProgress').onclick=()=>{let p=['Not started','In progress','Completed'];f.progress=p[(p.indexOf(f.progress||'Not started')+1)%3];save();showDetail(f)};document.getElementById('detailEdit').onclick=()=>{document.getElementById('detailBack').classList.remove('open');openFeature(f)};document.getElementById('detailBack').classList.add('open')}
 document.getElementById('closeDetail').onclick=()=>document.getElementById('detailBack').classList.remove('open');
-document.getElementById('addAppBtn').onclick=()=>{let a=prompt('Enter the app name:');if(a&&a.trim()&&!data.apps.includes(a.trim())){data.apps.push(a.trim());save();toast('App added')}};
+function closeCustomApp(){document.getElementById('customAppBack').classList.remove('open');document.getElementById('customAppForm').reset()}
+document.getElementById('addAppBtn').onclick=()=>{document.getElementById('customAppBack').classList.add('open');document.getElementById('customAppName').focus()};
+document.getElementById('closeCustomApp').onclick=closeCustomApp;
+document.getElementById('cancelCustomApp').onclick=closeCustomApp;
+document.getElementById('customAppForm').onsubmit=e=>{e.preventDefault();if(addApp(document.getElementById('customAppName').value))closeCustomApp()};
 function canonicalApp(name){const n=String(name||'').toLowerCase();if(/openai|chatgpt|gpt|codex|sora/.test(n))return 'ChatGPT';if(/canva/.test(n))return 'Canva';if(/runway/.test(n))return 'Runway';if(/anthropic|claude/.test(n))return 'Claude';if(/instagram|meta newsroom|meta platforms/.test(n))return 'Instagram';if(/google|gemini|deepmind|gemma|veo/.test(n))return 'Google Gemini';return data.apps.find(a=>a.toLowerCase()===n)||name}
 async function research(){const buttons=['checkBtn','checkBtn2'].map(k=>document.getElementById(k)).filter(Boolean);buttons.forEach(b=>{b.disabled=true;b.textContent='Checking…'});try{const response=await fetch('./updates.json?refresh='+Date.now(),{cache:'no-store'});if(!response.ok)throw new Error('Feed unavailable ('+response.status+')');const feed=await response.json();if(!Array.isArray(feed.updates))throw new Error('The update feed format is invalid');let added=0,refreshed=0,unfollowed=0;for(const item of feed.updates){if(!item.title||!item.app)continue;const app=canonicalApp(item.app);if(!data.apps.includes(app)){unfollowed++;continue}const date=item.date||'';const duplicate=data.features.find(f=>f.title===item.title&&canonicalApp(f.app)===app&&f.date===date);if(duplicate){let changed=false;for(const key of ['description','what_changed','uses','steps','example_prompt','availability','guide_status','source','video','tutorial_videos','youtube_search_url','tutorial_video_status']){const value=item[key];if(value!==undefined&&value!==null&&value!==''&&JSON.stringify(duplicate[key])!==JSON.stringify(value)){duplicate[key]=value;changed=true}}if(changed)refreshed++;continue}data.features.unshift({id:id(),created:Date.now(),title:item.title,app,date,status:item.status||'Official announcement',importance:item.importance||'Minor',description:item.description||'',what_changed:item.what_changed||'',uses:item.uses||'',steps:item.steps||'',example_prompt:item.example_prompt||'',guide_status:item.guide_status||'Needs tutorial',availability:item.availability||'',source:item.source||'',video:item.video||'',tutorial_videos:item.tutorial_videos||[],youtube_search_url:item.youtube_search_url||'',tutorial_video_status:item.tutorial_video_status||'',notes:'',bookmarked:false,progress:'Not started'});added++}save();go('updates');if(added||refreshed)toast(added+' new · '+refreshed+' refreshed · '+unfollowed+' for apps not followed');else if(!feed.updates.length)toast('Feed is empty. Check GitHub Actions for collection errors.');else toast('No new updates. '+feed.updates.length+' feed items checked · '+(feed.lastUpdated||'date unavailable'))}catch(error){console.error('FeatureFlow update refresh failed:',error);toast('Update refresh failed: '+(error.message||'Check your connection'))}finally{buttons.forEach(b=>{b.disabled=false;b.textContent='✦ Check latest updates'})}}
 ['checkBtn','checkBtn2'].forEach(k=>document.getElementById(k).onclick=research);
