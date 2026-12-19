@@ -1,8 +1,10 @@
 {
-  "lastUpdated": "2026-12-19T07:07:14Z",
+  "lastUpdated": "2026-12-19T07:07:30Z",
   "note": "Automatically collected daily from official publisher feeds. Tap Check Latest Updates in FeatureFlow to import new items. Automatic feed coverage currently includes OpenAI, Google AI/DeepMind, Canva Engineering and Meta Newsroom (Instagram mentions). Claude/Anthropic and Runway do not currently have verified official RSS feeds in this collector; their updates are not claimed to be covered. Tutorial guidance is a basic reading checklist, not an AI-generated feature tutorial. India/plan availability must be checked at the official source.",
-  "feedsChecked": 5,
-  "feedErrors": [],
+  "feedsChecked": 4,
+  "feedErrors": [
+    "Google DeepMind: ParseError"
+  ],
   "updates": [
     {
       "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
@@ -164,9 +166,9 @@
       "uses": "A detailed tutorial is not available yet. This item includes the publisher's announcement summary.",
       "steps": "1. Read the explanation above.\\n2. Open the official source to check exact instructions and availability.\\n3. Try the feature only if it is visible in your account.",
       "availability": "India and plan availability have not been independently verified. Check the official announcement and your account.",
-      "source": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/",
+      "source": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
       "video": "",
-      "_source": "Google DeepMind",
+      "_source": "Google AI",
       "guide_status": "Needs tutorial"
     },
     {
@@ -299,9 +301,9 @@
       "uses": "A detailed tutorial is not available yet. This item includes the publisher's announcement summary.",
       "steps": "1. Read the explanation above.\\n2. Open the official source to check exact instructions and availability.\\n3. Try the feature only if it is visible in your account.",
       "availability": "India and plan availability have not been independently verified. Check the official announcement and your account.",
-      "source": "https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/",
+      "source": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/",
       "video": "",
-      "_source": "Google DeepMind",
+      "_source": "Google AI",
       "guide_status": "Needs tutorial"
     },
     {
