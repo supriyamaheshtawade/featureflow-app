@@ -20,7 +20,7 @@ OUTPUT = ROOT / "updates.json"
 MAX_ITEMS_PER_FEED = 20
 MAX_AGE_DAYS = 180
 GEMINI_API_KEY = os.environ.get('GEMINI_API_KEY', '').strip()
-GEMINI_MODEL = os.environ.get('GEMINI_MODEL', 'gemini-2.5-flash-lite')
+GEMINI_MODEL = os.environ.get('GEMINI_MODEL', 'gemini-3.5-flash-lite')
 USER_AGENT = "FeatureFlowUpdateCollector/1.0 (+https://github.com/supriyamaheshtawade/featureflow-app)"
 
 # Official publisher feeds. Some followed products do not publish a public RSS feed;
