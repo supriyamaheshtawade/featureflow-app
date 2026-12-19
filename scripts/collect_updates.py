@@ -156,7 +156,7 @@ def make_beginner_guide(item):
         "\\nAnnouncement: " + item.get("description","") + "\\nOfficial URL: " + item["source"]
     )
     body = json.dumps({"contents":[{"parts":[{"text":prompt}]}],"generationConfig":{"temperature":0.2,"responseMimeType":"application/json"}}).encode()
-    req = Request("https://generativelanguage.googleapis.com/v1beta/models/" + GEMINI_MODEL + ":generateContent?key=" + GEMINI_API_KEY, data=body, headers={"Content-Type":"application/json"}, method="POST")
+    req = Request("https://generativelanguage.googleapis.com/v1beta/models/" + GEMINI_MODEL + ":generateContent", data=body, headers={"Content-Type":"application/json","x-goog-api-key":GEMINI_API_KEY}, method="POST")
     try:
         with urlopen(req, timeout=45) as response:
             result = json.loads(response.read().decode())
