@@ -59,6 +59,18 @@ main{padding-top:34px}.h1{font-size:34px}
 .explorer-visual-4{background:radial-gradient(circle at 80% 20%,#fdba74 0,transparent 35%),linear-gradient(120deg,#553018,#b66a35)}
 .explorer-visual-mark{font-size:40px;font-weight:850;opacity:.95}.explorer-visual-label{font-size:10px;letter-spacing:2px;font-weight:800;opacity:.85}
 .explorer-actions{display:flex;gap:8px;flex-wrap:wrap;margin-top:3px}.explorer-card{min-height:300px}.explorer-card h3{min-height:42px}
+/* Dashboard product overview */
+.home-feature{position:relative;overflow:hidden;display:flex;flex-direction:column;align-items:flex-start;gap:9px;min-height:220px}
+.home-feature:after{content:"";position:absolute;width:120px;height:120px;border-radius:50%;right:-42px;top:-42px;background:var(--accent2);opacity:.7;pointer-events:none}
+.home-feature-icon{width:46px;height:46px;border-radius:14px;display:grid;place-items:center;font-size:25px;font-weight:800}
+.updates-icon{background:#eee9ff;color:#7057d9}.explorer-icon{background:#e5e2ff;color:#5844c7}.learning-icon{background:#dff6ef;color:#16866c}
+.home-feature-kicker{font-size:10px;letter-spacing:1.15px;font-weight:850;color:var(--muted)}
+.home-feature h2{font-size:19px;margin:0}.home-feature p{font-size:13px;line-height:1.55;color:var(--muted);margin:0 0 5px;flex:1}
+.dashboard-discoveries{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.dashboard-discovery{border:1px solid var(--line);border-radius:14px;padding:13px;min-width:0;background:var(--bg)}
+.dashboard-discovery .company-mark{margin-bottom:8px}.dashboard-discovery h3{font-size:14px;line-height:1.4;margin:5px 0}.dashboard-discovery p{font-size:12px;line-height:1.45;color:var(--muted);margin:0}
+.dashboard-discovery .tag{display:inline-flex;margin-top:8px}
+@media(max-width:700px){.dashboard-discoveries{grid-template-columns:1fr}.home-feature{min-height:unset}}
 /* AI Tools Explorer */
 .explorer-hero{display:flex;justify-content:space-between;align-items:center;gap:18px;padding:22px;border-radius:18px;margin:14px 0 18px;color:#fff;background:linear-gradient(115deg,#211d49,#5548bd 60%,#927dff)}
 .explorer-hero h2{margin:9px 0 4px;font-size:22px}.explorer-hero p{margin:0;color:#e8e3ff;font-size:13px}.explorer-hero-icon{font-size:62px;opacity:.65}
@@ -123,7 +135,11 @@ main{padding-top:34px}.h1{font-size:34px}
 <button class="active" data-page="dashboard"><span class="navico">⌂</span>Dashboard</button><button data-page="updates"><span class="navico">✦</span>Update Centre</button><button data-page="learning"><span class="navico">▣</span>Learning Centre</button><button data-page="explorer"><span class="navico">✧</span>AI Tools Explorer</button><button data-page="saved"><span class="navico">☆</span>Bookmarks</button><button data-page="settings"><span class="navico">⚙</span>Settings</button></nav></div><div class="sidefoot">Your AI tools, one learning space.<br>FeatureFlow 2.0</div></aside>
 <main><header class="top"><div><div class="eyebrow" id="crumb">YOUR WORKSPACE</div><div class="h1" id="pageTitle">Dashboard</div></div><div class="topactions"><input id="globalSearch" class="search" placeholder="⌕ Search features…"><button class="iconbtn" id="themeBtn" title="Toggle theme">☾</button><button class="iconbtn" id="notifyBtn" title="Notifications">♧</button></div></header>
 <section class="page active" id="page-dashboard"><div class="grid">
-<div class="card welcome span12"><h2>Stay curious. Stay up to date.</h2><p>Your personal space to discover AI app updates, understand new features and learn how to use them — one step at a time.</p><button class="btn" id="checkBtn">✦ Check latest updates</button> <button class="btn" id="addFeatureTop">＋ Add a feature</button></div>
+<div class="card welcome span12"><span class="tag green">YOUR AI DISCOVERY SPACE</span><h2>Discover AI. Explore what's new. Learn by doing.</h2><p>FeatureFlow brings app updates, emerging AI tools and beginner-friendly learning together in one place.</p><button class="btn" id="checkBtn">✦ Check latest updates</button> <button class="btn" data-go="explorer">✧ Explore new AI tools</button></div>
+<div class="card span4 home-feature"><div class="home-feature-icon updates-icon">✦</div><div class="home-feature-kicker">KEEP UP WITH YOUR APPS</div><h2>App Updates</h2><p>See new features and improvements in the apps you already follow.</p><button class="btn small" data-go="updates">Explore app updates →</button></div>
+<div class="card span4 home-feature"><div class="home-feature-icon explorer-icon">✧</div><div class="home-feature-kicker">DISCOVER WHAT'S NEXT</div><h2>AI Tools Explorer</h2><p>Find new AI products, models and capabilities from companies across the industry.</p><button class="btn small primary" data-go="explorer">Discover AI tools →</button></div>
+<div class="card span4 home-feature"><div class="home-feature-icon learning-icon">▷</div><div class="home-feature-kicker">TURN DISCOVERY INTO SKILL</div><h2>Learning Centre</h2><p>Build practical skills with saved guides, video tutorials and learning progress.</p><button class="btn small" data-go="learning">Start learning →</button></div>
+<div class="card span12"><div class="sectionhead"><div><h2>Fresh AI discoveries</h2><p class="muted">A preview of recently announced tools and capabilities.</p></div><button class="btn small" data-go="explorer">View AI Tools Explorer →</button></div><div class="dashboard-discoveries" id="dashboardDiscoveries"><div class="empty">Loading AI discoveries…</div></div></div>
 <div class="span12 stats"><div class="stat"><strong id="statApps">6</strong><span>Following apps</span></div><div class="stat"><strong id="statFeatures">0</strong><span>Features saved</span></div><div class="stat"><strong id="statDone">0%</strong><span>Learning progress</span></div></div>
 <div class="card span7"><div class="sectionhead"><h2>Followed apps</h2><button class="btn small soft" data-go="settings">Manage apps</button></div><div class="appchips" id="appchips"></div></div>
 <div class="card span5"><div class="sectionhead"><h2>Learning progress</h2><span class="muted" id="progressText">0%</span></div><div class="progress"><i id="progressBar" style="width:0%"></i></div><p class="muted" style="font-size:13px">Complete tutorials to build your progress.</p><button class="btn small" data-go="learning">Continue learning →</button></div>
@@ -186,6 +202,11 @@ document.getElementById('noticeList').innerHTML=data.notices.slice(-5).reverse()
 document.getElementById('notifyToggle').checked=localStorage.getItem('ff-notify')==='yes';
 }
 let explorerItems=[];
+function renderDashboardDiscoveries(){
+ const target=document.getElementById('dashboardDiscoveries');if(!target)return;
+ const items=explorerItems.slice(0,3);
+ target.innerHTML=items.map(x=>'<article class="dashboard-discovery"><span class="company-mark">'+esc((x.company||'AI').slice(0,1))+'</span><div class="muted" style="font-size:10px">'+esc(x.company||'AI company')+' · '+esc(x.date||'Recent')</div><h3>'+esc(x.title)+'</h3><p>'+esc((x.summary||x.description||'Official AI announcement.').slice(0,155))+'</p><span class="tag">'+esc(x.category||'AI discovery')+'</span></article>').join('')||'<div class="empty">New AI discoveries will appear here when the official-source feed has collected them. Explore the full section to see available items.</div>';
+}
 function renderExplorer(){
  const q=(document.getElementById('explorerSearch')?.value||'').toLowerCase(), company=document.getElementById('explorerCompany')?.value||'', type=document.getElementById('explorerType')?.value||'';
  const list=explorerItems.filter(x=>(!q||(x.title+' '+x.description+' '+x.company+' '+(x.category||'')).toLowerCase().includes(q))&&(!company||x.company===company)&&(!type||x.category===type));
@@ -195,6 +216,7 @@ function renderExplorer(){
  if(companies.includes(old))sel.value=old;
  document.getElementById('explorerMeta').textContent=explorerItems.length+' discoveries · '+(window.explorerLastUpdated?'Updated '+new Date(window.explorerLastUpdated).toLocaleString():'Feed date unavailable');
  document.getElementById('explorerList').innerHTML=list.map((x,i)=>{const summary=x.summary||x.description||'The publisher has announced this AI product or capability. Open the official source to verify its details.';const search='https://www.youtube.com/results?search_query='+encodeURIComponent((x.company||'AI')+' '+x.title+' tutorial how to use');return '<article class="explorer-card"><div class="explorer-visual explorer-visual-'+(i%5)+'"><span class="explorer-visual-mark">'+esc((x.company||'AI').slice(0,1))+'</span><span class="explorer-visual-label">AI DISCOVERY</span></div><div class="explorer-card-head"><span class="company-mark">'+esc((x.company||'AI').slice(0,1))+'</span><div><strong>'+esc(x.company||'AI company')+'</strong><div class="muted" style="font-size:11px">'+esc(x.date||'Date unavailable')+'</div></div></div><div class="explorer-tags"><span class="tag">'+esc(x.category||'AI product')+'</span><span class="tag green">New announcement</span></div><h3>'+esc(x.title)+'</h3><p>'+esc(summary)+'</p><div class="explorer-actions"><button class="btn small primary" data-explore-detail="'+esc(x.id||x.source||String(i))+'">Explore tool</button><a class="btn small" href="'+esc(search)+'" target="_blank" rel="noopener">▶ Video tutorials</a></div><a class="source-link" href="'+esc(x.source||'#')+'" target="_blank" rel="noopener">Official announcement ↗</a></article>'}).join('')||'<div class="empty">No discoveries match these filters yet.</div>';
+ renderDashboardDiscoveries();
 }
 async function loadExplorer(showToast=false){
  const b=document.getElementById('refreshExplorer');if(b){b.disabled=true;b.textContent='Refreshing…'}
