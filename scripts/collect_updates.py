@@ -13,11 +13,14 @@ from urllib.parse import urlparse
 import json
 import re
 import xml.etree.ElementTree as ET
+import os
 
 ROOT = Path(__file__).resolve().parents[1]
 OUTPUT = ROOT / "updates.json"
 MAX_ITEMS_PER_FEED = 20
 MAX_AGE_DAYS = 180
+GEMINI_API_KEY = os.environ.get('GEMINI_API_KEY', '').strip()
+GEMINI_MODEL = os.environ.get('GEMINI_MODEL', 'gemini-2.5-flash-lite')
 USER_AGENT = "FeatureFlowUpdateCollector/1.0 (+https://github.com/supriyamaheshtawade/featureflow-app)"
 
 # Official publisher feeds. Some followed products do not publish a public RSS feed;
@@ -127,7 +130,7 @@ def parse_feed(xml_bytes, config):
             "status": "Confirmed release",
             "importance": "Major" if any(word in text for word in ("launch", "introducing", "available", "rolling out", "release", "new feature")) else "Minor",
             "description": description or "Official announcement. Open the source for full details.",
-            "uses": "Read the official announcement to see how this change may fit your workflow.",
+            "uses": "",
             "steps": "1. Open the official source.\n2. Check whether the feature is available on your account and plan.\n3. Try it in the relevant app.",
             "availability": "India and plan availability have not been independently verified. Check the official announcement and your account.",
             "source": link,
@@ -135,6 +138,43 @@ def parse_feed(xml_bytes, config):
             "_source": config["name"],
         })
     return found
+
+
+def make_beginner_guide(item):
+    """Use an optional Gemini free-tier key; never fabricate a guide on failure."""
+    if not GEMINI_API_KEY:
+        item["guide_status"] = "Needs tutorial"
+        item["uses"] = "A detailed tutorial is not available yet. This item includes the publisher's announcement summary."
+        item["steps"] = "1. Read the explanation above.\\n2. Open the official source to check exact instructions and availability.\\n3. Try the feature only if it is visible in your account."
+        return item
+    prompt = (
+        "Create a beginner-friendly guide in plain English using ONLY the announcement facts below. "
+        "Never invent menu names, buttons, plan access, country availability or steps. "
+        "If the source lacks exact UI instructions, say that clearly. Return valid JSON with string fields "
+        "simple_explanation, what_changed, practical_uses, beginner_steps, example_prompt, availability. "
+        "App: " + item["app"] + "\\nTitle: " + item["title"] + "\\nDate: " + item.get("date","") +
+        "\\nAnnouncement: " + item.get("description","") + "\\nOfficial URL: " + item["source"]
+    )
+    body = json.dumps({"contents":[{"parts":[{"text":prompt}]}],"generationConfig":{"temperature":0.2,"responseMimeType":"application/json"}}).encode()
+    req = Request("https://generativelanguage.googleapis.com/v1beta/models/" + GEMINI_MODEL + ":generateContent?key=" + GEMINI_API_KEY, data=body, headers={"Content-Type":"application/json"}, method="POST")
+    try:
+        with urlopen(req, timeout=45) as response:
+            result = json.loads(response.read().decode())
+        guide = json.loads(result["candidates"][0]["content"]["parts"][0]["text"])
+        item["description"] = guide.get("simple_explanation") or item.get("description","")
+        item["what_changed"] = guide.get("what_changed","")
+        item["uses"] = guide.get("practical_uses","")
+        item["steps"] = guide.get("beginner_steps","")
+        item["example_prompt"] = guide.get("example_prompt","")
+        item["availability"] = guide.get("availability","Not stated in the official announcement.")
+        item["guide_status"] = "AI guide generated"
+    except Exception as exc:
+        item["guide_status"] = "Needs tutorial"
+        item["uses"] = "The optional free AI service was unavailable or its quota was reached. No tutorial was invented."
+        item["steps"] = "1. Read the publisher's announcement summary.\\n2. Check the official source for exact instructions.\\n3. Try the feature only if it is available in your account."
+        item["guide_error"] = type(exc).__name__
+    return item
+
 
 def main():
     existing = {}
@@ -166,6 +206,12 @@ def main():
             failures.append(f'{feed["name"]}: {type(exc).__name__}')
 
     updates = list(by_key.values())
+    # Rebuild old placeholder guides and enrich newly collected items.
+    for item in updates:
+        if not item.get("uses") or "Read the official announcement" in item.get("uses", "") or not item.get("steps"):
+            make_beginner_guide(item)
+        elif not item.get("guide_status"):
+            item["guide_status"] = "Needs tutorial"
     updates.sort(key=lambda item: item.get("date", ""), reverse=True)
     # Keep a manageable history while preserving previously collected entries.
     updates = updates[:250]
