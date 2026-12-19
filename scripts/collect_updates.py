@@ -62,7 +62,7 @@ FEEDS = [
 
 def clean_html(value):
     value = unescape(value or "")
-    value = re.sub(r"<(script|style).*?>.*?</\\1>", " ", value, flags=re.I | re.S)
+    value = re.sub(r"<(?:script|style).*?>.*?</(?:script|style)>", " ", value, flags=re.I | re.S)
     value = re.sub(r"<[^>]+>", " ", value)
     return re.sub(r"\s+", " ", value).strip()[:1200]
 
