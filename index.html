@@ -59,6 +59,17 @@ main{padding-top:34px}.h1{font-size:34px}
 .explorer-visual-4{background:radial-gradient(circle at 80% 20%,#fdba74 0,transparent 35%),linear-gradient(120deg,#553018,#b66a35)}
 .explorer-visual-mark{font-size:40px;font-weight:850;opacity:.95}.explorer-visual-label{font-size:10px;letter-spacing:2px;font-weight:800;opacity:.85}
 .explorer-actions{display:flex;gap:8px;flex-wrap:wrap;margin-top:3px}.explorer-card{min-height:300px}.explorer-card h3{min-height:42px}
+/* First-visit FeatureFlow introduction */
+.newcomer-intro{display:grid;grid-template-columns:1.05fr .95fr;gap:22px;align-items:center;padding:clamp(18px,3vw,28px);background:linear-gradient(120deg,var(--card),var(--bg))}
+.newcomer-copy h2{font-size:clamp(21px,3vw,29px);line-height:1.2;max-width:580px;margin:12px 0 9px}
+.newcomer-copy p{font-size:13px;line-height:1.65;color:var(--muted);max-width:600px;margin:0}
+.newcomer-points{display:grid;gap:10px}
+.newcomer-points>div{display:flex;align-items:center;gap:12px;padding:12px;border:1px solid var(--line);border-radius:13px;background:var(--bg)}
+.newcomer-points>div>span{width:34px;height:34px;border-radius:10px;display:grid;place-items:center;background:var(--accent2);color:var(--accent);font-size:12px;font-weight:850;flex:none}
+.newcomer-points section{display:grid;gap:3px}.newcomer-points strong{font-size:13px}.newcomer-points small{font-size:11px;line-height:1.4;color:var(--muted)}
+.welcome h2{max-width:720px;font-size:clamp(25px,4vw,36px);line-height:1.12}
+.welcome p{max-width:680px;line-height:1.6}
+@media(max-width:760px){.newcomer-intro{grid-template-columns:1fr;gap:16px}}
 /* Dashboard product overview */
 .home-feature{position:relative;overflow:hidden;display:flex;flex-direction:column;align-items:flex-start;gap:9px;min-height:220px}
 .home-feature:after{content:"";position:absolute;width:120px;height:120px;border-radius:50%;right:-42px;top:-42px;background:var(--accent2);opacity:.7;pointer-events:none}
@@ -139,6 +150,7 @@ main{padding-top:34px}.h1{font-size:34px}
 <div class="card span4 home-feature"><div class="home-feature-icon updates-icon">✦</div><div class="home-feature-kicker">KEEP UP WITH YOUR APPS</div><h2>App Updates</h2><p>See new features and improvements in the apps you already follow.</p><button class="btn small" data-go="updates">Explore app updates →</button></div>
 <div class="card span4 home-feature"><div class="home-feature-icon explorer-icon">✧</div><div class="home-feature-kicker">DISCOVER WHAT'S NEXT</div><h2>AI Tools Explorer</h2><p>Find new AI products, models and capabilities from companies across the industry.</p><button class="btn small primary" data-go="explorer">Discover AI tools →</button></div>
 <div class="card span4 home-feature"><div class="home-feature-icon learning-icon">▷</div><div class="home-feature-kicker">TURN DISCOVERY INTO SKILL</div><h2>Learning Centre</h2><p>Build practical skills with saved guides, video tutorials and learning progress.</p><button class="btn small" data-go="learning">Start learning →</button></div>
+<div class="card span12 newcomer-intro"><div class="newcomer-copy"><span class="tag green">WHAT IS FEATUREFLOW?</span><h2>One place to keep up with the fast-moving world of AI.</h2><p>Instead of searching across dozens of websites, use FeatureFlow to spot important updates, discover new AI tools and find ways to put them into practice.</p></div><div class="newcomer-points"><div><span>01</span><section><strong>Stay informed</strong><small>Follow the apps you use and see their latest features.</small></section></div><div><span>02</span><section><strong>Find what's next</strong><small>Explore new AI products and capabilities across the industry.</small></section></div><div><span>03</span><section><strong>Learn by trying</strong><small>Open guides and video tutorials, then track your progress.</small></section></div></div></div>
 <div class="card span12"><div class="sectionhead"><div><h2>Fresh AI discoveries</h2><p class="muted">A preview of recently announced tools and capabilities.</p></div><button class="btn small" data-go="explorer">View AI Tools Explorer →</button></div><div class="dashboard-discoveries" id="dashboardDiscoveries"><div class="empty">Loading AI discoveries…</div></div></div>
 <div class="span12 stats"><div class="stat"><strong id="statApps">6</strong><span>Following apps</span></div><div class="stat"><strong id="statFeatures">0</strong><span>Features saved</span></div><div class="stat"><strong id="statDone">0%</strong><span>Learning progress</span></div></div>
 <div class="card span7"><div class="sectionhead"><h2>Followed apps</h2><button class="btn small soft" data-go="settings">Manage apps</button></div><div class="appchips" id="appchips"></div></div>
