@@ -144,7 +144,7 @@ def make_beginner_guide(item):
     """Use an optional Gemini free-tier key; never fabricate a guide on failure."""
     if not GEMINI_API_KEY:
         item["guide_status"] = "Needs tutorial"
-        item["uses"] = "A detailed tutorial is not available yet. This item includes the publisher's announcement summary."
+        item["uses"] = ""
         item["steps"] = ""
         return item
     prompt = (
@@ -208,7 +208,7 @@ def main():
     updates = list(by_key.values())
     # Rebuild old placeholder guides and enrich newly collected items.
     for item in updates:
-        if not item.get("uses") or "Read the official announcement" in item.get("uses", "") or not item.get("steps"):
+        if (not item.get("uses") or "Read the official announcement" in item.get("uses", "") or "A detailed tutorial is not available yet" in item.get("uses", "") or not item.get("steps")):
             make_beginner_guide(item)
         elif not item.get("guide_status"):
             item["guide_status"] = "Needs tutorial"
