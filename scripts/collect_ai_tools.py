@@ -15,6 +15,7 @@ MAX_AGE_DAYS=180
 SOURCES=[
  {"company":"OpenAI","url":"https://openai.com/news/rss.xml","domains":{"openai.com"}},
  {"company":"Google","url":"https://blog.google/technology/ai/rss/","domains":{"blog.google"}},
+ {"company":"Anthropic","url":"https://www.anthropic.com/news/rss.xml","domains":{"anthropic.com"}},
  {"company":"Google DeepMind","url":"https://deepmind.google/blog/rss.xml","domains":{"deepmind.google"}},
  {"company":"Meta","url":"https://about.fb.com/news/feed/","domains":{"about.fb.com"}},
  {"company":"Microsoft","url":"https://blogs.microsoft.com/feed/","domains":{"blogs.microsoft.com"}},
@@ -23,6 +24,7 @@ SOURCES=[
  {"company":"Hugging Face","url":"https://huggingface.co/blog/feed.xml","domains":{"huggingface.co"}},
  {"company":"NVIDIA","url":"https://blogs.nvidia.com/feed/","domains":{"blogs.nvidia.com"}},
  {"company":"AWS","url":"https://aws.amazon.com/blogs/machine-learning/feed/","domains":{"aws.amazon.com"}},
+ {"company":"Perplexity","url":"https://www.perplexity.ai/hub/blog/rss.xml","domains":{"perplexity.ai"}},
 ]
 LAUNCH=re.compile(r"\b(introduc|launch|announc|available|release|preview|roll.?out|new model|new tool|now in|general availability|open source|open.?weight|agent)\b",re.I)
 AI=re.compile(r"\b(ai|artificial intelligence|agent|model|llm|generative|copilot|assistant|video generation|image generation|voice|reasoning|multimodal|robot)\b",re.I)
@@ -66,6 +68,7 @@ def main():
     if date and datetime.fromisoformat(date).date() < (datetime.now(timezone.utc)-timedelta(days=MAX_AGE_DAYS)).date():continue
     blob=title+" "+desc
     if not LAUNCH.search(title) or not AI.search(blob) or NOISE.search(title):continue
+    if re.search(r"\\b(customer|customers|case study|case studies|partner|partners|researchers|benchmark)\\b", title, re.I): continue
     key=(source["company"].lower(),title.lower(),date)
     by[key]={"id":str(abs(hash(key))),"title":title,"company":source["company"],"date":date,"summary":desc or "Open the official announcement for the product description.","category":"AI product / capability","source":link,"source_type":"Official company announcement","status":"Needs review"}
   except Exception as e: errors.append(source["company"]+": "+type(e).__name__)
