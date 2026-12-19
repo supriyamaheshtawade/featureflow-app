@@ -215,9 +215,22 @@ document.getElementById('notifyToggle').checked=localStorage.getItem('ff-notify'
 }
 let explorerItems=[];
 function renderDashboardDiscoveries(){
- const target=document.getElementById('dashboardDiscoveries');if(!target)return;
+ const target=document.getElementById('dashboardDiscoveries');
+ if(!target)return;
  const items=explorerItems.slice(0,3);
- target.innerHTML=items.map(x=>'<article class="dashboard-discovery"><span class="company-mark">'+esc((x.company||'AI').slice(0,1))+'</span><div class="muted" style="font-size:10px">'+esc(x.company||'AI company')+' · '+esc(x.date||'Recent')</div><h3>'+esc(x.title)+'</h3><p>'+esc((x.summary||x.description||'Official AI announcement.').slice(0,155))+'</p><span class="tag">'+esc(x.category||'AI discovery')+'</span></article>').join('')||'<div class="empty">New AI discoveries will appear here when the official-source feed has collected them. Explore the full section to see available items.</div>';
+ target.innerHTML=items.map(x=>{
+  const company=esc(x.company||'AI company');
+  const title=esc(x.title||'Untitled discovery');
+  const date=esc(x.date||'Recent');
+  const summary=esc((x.summary||x.description||'Official AI announcement.').slice(0,155));
+  const category=esc(x.category||'AI discovery');
+  const mark=esc((x.company||'AI').slice(0,1));
+  return `<article class="dashboard-discovery">
+   <span class="company-mark">${mark}</span>
+   <div class="muted" style="font-size:10px">${company} · ${date}</div>
+   <h3>${title}</h3><p>${summary}</p><span class="tag">${category}</span>
+  </article>`;
+ }).join('')||'<div class="empty">New AI discoveries will appear here when the official-source feed has collected them. Explore the full section to see available items.</div>';
 }
 function renderExplorer(){
  const q=(document.getElementById('explorerSearch')?.value||'').toLowerCase(), company=document.getElementById('explorerCompany')?.value||'', type=document.getElementById('explorerType')?.value||'';
