@@ -9,7 +9,7 @@ from email.utils import parsedate_to_datetime
 from html import unescape
 from pathlib import Path
 from urllib.request import Request, urlopen
-from urllib.parse import urlparse
+from urllib.parse import urlparse, urlencode
 import json
 import re
 import xml.etree.ElementTree as ET
@@ -21,6 +21,8 @@ MAX_ITEMS_PER_FEED = 20
 MAX_AGE_DAYS = 180
 GEMINI_API_KEY = os.environ.get('GEMINI_API_KEY', '').strip()
 GEMINI_MODEL = os.environ.get('GEMINI_MODEL', 'gemini-3.5-flash-lite')
+YOUTUBE_API_KEY = os.environ.get('YOUTUBE_API_KEY', '').strip()
+YOUTUBE_SEARCH_LIMIT = 12
 USER_AGENT = "FeatureFlowUpdateCollector/1.0 (+https://github.com/supriyamaheshtawade/featureflow-app)"
 
 # Official publisher feeds. Some followed products do not publish a public RSS feed;
@@ -149,6 +151,31 @@ def parse_feed(xml_bytes, config):
     return found
 
 
+def find_youtube_tutorials(item):
+    query = item.get('app', '') + ' ' + item.get('title', '') + ' beginner tutorial'
+    item['youtube_search_url'] = 'https://www.youtube.com/results?' + urlencode({'search_query': query})
+    if not YOUTUBE_API_KEY:
+        item.setdefault('tutorial_videos', [])
+        return item
+    params = urlencode({'part':'snippet','q':query,'type':'video','maxResults':3,'regionCode':'IN','relevanceLanguage':'en','safeSearch':'strict','videoEmbeddable':'true','order':'relevance','key':YOUTUBE_API_KEY})
+    request = Request('https://www.googleapis.com/youtube/v3/search?' + params, headers={'User-Agent': USER_AGENT})
+    try:
+        with urlopen(request, timeout=20) as response:
+            payload = json.loads(response.read().decode('utf-8'))
+        videos = []
+        for result in payload.get('items', []):
+            video_id = (result.get('id') or {}).get('videoId')
+            snippet = result.get('snippet') or {}
+            if video_id:
+                videos.append({'video_id':video_id,'title':clean_html(snippet.get('title','')),'channel':clean_html(snippet.get('channelTitle','')),'published_at':snippet.get('publishedAt',''),'thumbnail':((snippet.get('thumbnails') or {}).get('medium') or {}).get('url',''),'url':'https://www.youtube.com/watch?v='+video_id})
+        item['tutorial_videos'] = videos
+        item['tutorial_video_status'] = 'YouTube results found' if videos else 'No matching videos found'
+    except Exception as exc:
+        item['tutorial_videos'] = []
+        item['tutorial_video_status'] = 'YouTube search unavailable'
+        item['youtube_search_error'] = type(exc).__name__
+    return item
+
 def make_beginner_guide(item):
     """Use an optional Gemini free-tier key; never fabricate a guide on failure."""
     if not GEMINI_API_KEY:
@@ -215,8 +242,15 @@ def main():
             failures.append(f'{feed["name"]}: {type(exc).__name__}')
 
     updates = list(by_key.values())
-    # Rebuild old placeholder guides and enrich newly collected items.
+    # Rebuild old placeholder guides and attach YouTube resources.
+    youtube_searches = 0
     for item in updates:
+        if not item.get("tutorial_videos") and youtube_searches < YOUTUBE_SEARCH_LIMIT:
+            find_youtube_tutorials(item)
+            if YOUTUBE_API_KEY:
+                youtube_searches += 1
+        elif not item.get("youtube_search_url"):
+            item["youtube_search_url"] = "https://www.youtube.com/results?" + urlencode({"search_query": item.get("app", "") + " " + item.get("title", "") + " beginner tutorial"})
         if (not item.get("uses") or "Read the official announcement" in item.get("uses", "") or "A detailed tutorial is not available yet" in item.get("uses", "") or not item.get("steps")):
             make_beginner_guide(item)
         elif not item.get("guide_status"):
