@@ -34,7 +34,7 @@ main{padding-top:34px}.h1{font-size:34px}
 .chip{min-height:86px;display:flex;flex-direction:column;justify-content:center;align-items:flex-start;gap:7px;border-radius:16px;padding:13px;background:var(--bg);transition:transform .18s,border-color .18s}
 .chip:hover{transform:translateY(-3px);border-color:var(--accent)}
 .appmark{width:34px;height:34px;border-radius:11px;display:grid;place-items:center;color:white;font-weight:850;font-size:15px;box-shadow:0 5px 13px #0002;overflow:hidden}
-.appmark img{width:21px;height:21px;object-fit:contain;filter:brightness(0) invert(1)}
+.appmark img{width:25px;height:25px;object-fit:contain;filter:none}.appmark:has(img){background:var(--panel);border:1px solid var(--line);box-shadow:0 4px 12px #0001}
 .appname{font-size:13px;font-weight:750}.app-row{padding:13px 0}.app-row .appidentity{display:flex;align-items:center;gap:11px}
 .item{padding:18px 0}.item h3{font-size:16px;line-height:1.35}.item .featuretop{display:flex;align-items:center;gap:11px;margin-bottom:8px}
 .featuremark{width:42px;height:42px;border-radius:13px;display:grid;place-items:center;color:white;font-weight:850;font-size:17px;flex:none;box-shadow:0 7px 16px #0002}
@@ -99,7 +99,7 @@ function go(page){document.querySelectorAll('.page').forEach(x=>x.classList.remo
 document.getElementById('nav').addEventListener('click',e=>{let b=e.target.closest('[data-page]');if(b)go(b.dataset.page)});
 document.addEventListener('click',e=>{let b=e.target.closest('[data-go]');if(b)go(b.dataset.go)});
 function appMeta(name){let key=String(name||'').toLowerCase();let m=[['chatgpt','#10a37f','C','chatgpt'],['canva','#00a9e8','C','canva'],['runway','#171717','R','runway'],['claude','#c87545','✳','claude'],['instagram','#d94687','◎','instagram'],['google gemini','#4285f4','✦','googlegemini']].find(x=>key.includes(x[0]));return m||[name?'#69738d':'#69738d',(name||'?').slice(0,1).toUpperCase(), ''];}
-function appMark(name){let m=appMeta(name);let bg=m[1]||'#69738d',letter=m[2]||'?';return '<span class="appmark" style="background:'+bg+'">'+letter+'</span>'}
+function appMark(name){let m=appMeta(name);let bg=m[1]||'#69738d',letter=m[2]||'?';let domains={'chatgpt':'chatgpt.com','canva':'canva.com','runway':'runwayml.com','claude':'claude.ai','instagram':'instagram.com','googlegemini':'gemini.google.com'};let domain=domains[m[3]];return '<span class="appmark" style="background:'+bg+'">'+(domain?'<img src="https://www.google.com/s2/favicons?domain='+domain+'&sz=128" alt="" loading="lazy">':letter)+'</span>'}
 function appOptions(){return data.apps.map(a=>'<option>'+esc(a)+'</option>').join('')}
 function statusTag(s){let cls=s==='Confirmed release'?'green':s==='Unverified / rumour'?'orange':'';return '<span class="tag '+cls+'">'+esc(s)+'</span>'}
 function featureCard(f){return '<div class="item"><div class="featuretop">'+appMark(f.app)+'<div><div class="featuremeta">'+statusTag(f.status)+' <span class="tag">'+esc(f.importance||'Major')+'</span></div><h3>'+esc(f.title)+'</h3></div></div><p>'+esc(f.date||'Date not specified')+' · '+esc(f.description||'No summary added yet.')+'</p><div class="actions"><button class="btn small soft" data-detail="'+f.id+'">↗ Learn feature</button><button class="btn small" data-book="'+f.id+'">'+(f.bookmarked?'★ Saved':'☆ Bookmark')+'</button><button class="btn small" data-edit="'+f.id+'">✎ Edit</button></div></div>'}
