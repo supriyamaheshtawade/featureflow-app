@@ -1,15 +1,49 @@
 {
-  "lastUpdated": "2026-12-22T10:11:02Z",
-  "sourcesChecked": 9,
+  "lastUpdated": "2026-12-23T09:56:46Z",
+  "sourcesChecked": 8,
   "sourceErrors": [
     "Anthropic: HTTPError",
+    "Google DeepMind: ParseError",
     "Adobe: HTTPError",
     "Perplexity: HTTPError"
   ],
   "note": "Items are collected from company-owned feeds. Each item links to its original publisher. This feed is a discovery shortlist, not a guarantee that every item is a consumer-ready tool; review the announcement before relying on availability or pricing.",
   "tools": [
     {
-      "id": "2008697100913521785",
+      "id": "1128502185050438237",
+      "title": "Zuora closes the agent optimization loop: Turning production traces for agentic RL with Amazon Bedrock AgentCore and Amazon SageMaker AI",
+      "company": "AWS",
+      "date": "2026-12-22",
+      "summary": "Zuora moved its on-call incident-triage agent from Claude Sonnet 4.5 to the open-weight Qwen3.6-27B model using only production traces. With Amazon Bedrock AgentCore optimization and Amazon SageMaker AI multi-turn reinforcement learning, Zuora raised P2 incident recall from 45.3% to 93.3% on live shadow traffic, with no human-labeled data required.",
+      "category": "AI product / capability",
+      "source": "https://aws.amazon.com/blogs/machine-learning/zuora-closes-the-agent-optimization-loop-turning-production-traces-for-agentic-rl-with-amazon-bedrock-agentcore-and-amazon-sagemaker-ai/",
+      "source_type": "Official company announcement",
+      "status": "Needs review"
+    },
+    {
+      "id": "5495754904243530213",
+      "title": "Build a self-correcting Text-to-SQL agent with semantic caching on Amazon Bedrock",
+      "company": "AWS",
+      "date": "2026-12-22",
+      "summary": "Deploy a self-correcting Text-to-SQL agent on Amazon Bedrock with the Strands Agents SDK. A single AWS CloudFormation template provisions the vector store, semantic cache, and multi-engine connectors for Amazon Redshift, Amazon RDS, and Snowflake, deployable in under 30 minutes on AgentCore runtime with full observability.",
+      "category": "AI product / capability",
+      "source": "https://aws.amazon.com/blogs/machine-learning/build-a-self-correcting-text-to-sql-agent-with-semantic-caching-on-amazon-bedrock/",
+      "source_type": "Official company announcement",
+      "status": "Needs review"
+    },
+    {
+      "id": "6401304436865315117",
+      "title": "Author Dogwood policies in your coding agent for Amazon Bedrock AgentCore",
+      "company": "AWS",
+      "date": "2026-12-22",
+      "summary": "The writing-agentcore-policy skill turns natural language policy rules into validated Dogwood policies for Amazon Bedrock AgentCore, right inside your coding agent. This post shows how the skill translates a bank's policy document, which authoring decisions it makes, and how the wording of a rule shapes the policy you get.",
+      "category": "AI product / capability",
+      "source": "https://aws.amazon.com/blogs/machine-learning/author-dogwood-policies-in-your-coding-agent-for-amazon-bedrock-agentcore/",
+      "source_type": "Official company announcement",
+      "status": "Needs review"
+    },
+    {
+      "id": "551418493664162990",
       "title": "Open source local AI for text, speech, and LLMs with memory on macOS",
       "company": "AWS",
       "date": "2026-12-21",
@@ -20,7 +54,7 @@
       "status": "Needs review"
     },
     {
-      "id": "8300462447709438392",
+      "id": "5404324906884937163",
       "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
       "company": "OpenAI",
       "date": "2026-12-18",
@@ -31,7 +65,7 @@
       "status": "Needs review"
     },
     {
-      "id": "5133407433273514638",
+      "id": "5647811277155095084",
       "title": "Understanding AI agent costs: Agent-level cost visibility with Amazon Bedrock AgentCore",
       "company": "AWS",
       "date": "2026-12-18",
@@ -42,7 +76,7 @@
       "status": "Needs review"
     },
     {
-      "id": "342924997075819034",
+      "id": "4480953692494382953",
       "title": "Agent-driven MLOps at GS Caltex with Amazon SageMaker AI, part 2",
       "company": "AWS",
       "date": "2026-12-17",
@@ -53,7 +87,7 @@
       "status": "Needs review"
     },
     {
-      "id": "2918214330138377844",
+      "id": "7802897960881653306",
       "title": "Muse Is Now Available in India: The World’s First Personal AI Agent Built for Everyone",
       "company": "Meta",
       "date": "2026-12-16",
@@ -64,7 +98,7 @@
       "status": "Needs review"
     },
     {
-      "id": "8713604324171565398",
+      "id": "1170633099184102977",
       "title": "A more helpful creative agent in Google Flow",
       "company": "Google",
       "date": "2026-12-15",
@@ -75,7 +109,7 @@
       "status": "Needs review"
     },
     {
-      "id": "1549806531782618474",
+      "id": "1416508520459301722",
       "title": "Can Your Agent's Memory Find the Answer? Introducing recall-eval",
       "company": "Hugging Face",
       "date": "2026-12-09",
@@ -86,7 +120,7 @@
       "status": "Needs review"
     },
     {
-      "id": "529375943358848976",
+      "id": "2424957167846071075",
       "title": "GLM-5.4 is now available on Mistral Cloud, on day zero.",
       "company": "Mistral AI",
       "date": "2026-12-02",
@@ -97,7 +131,7 @@
       "status": "Needs review"
     },
     {
-      "id": "1574665730398292145",
+      "id": "3114429917271039307",
       "title": "NVIDIA and AWS Bring Vera Rubin to General Availability on Amazon EC2, Advancing Agentic and Physical AI",
       "company": "NVIDIA",
       "date": "2026-12-01",
@@ -108,7 +142,7 @@
       "status": "Needs review"
     },
     {
-      "id": "6030047648238689601",
+      "id": "5648822520048439151",
       "title": "Swarms, Flocks, Gangs: How to build, train, and evaluate multi-agent systems",
       "company": "Hugging Face",
       "date": "2026-11-26",
@@ -119,7 +153,7 @@
       "status": "Needs review"
     },
     {
-      "id": "2402929574582908449",
+      "id": "1196194684702687039",
       "title": "Mistral raises €3B to make sovereign, open-weight AI the technology frontier",
       "company": "Mistral AI",
       "date": "2026-09-08",
