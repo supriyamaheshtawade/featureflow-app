@@ -1,16 +1,15 @@
 {
-  "lastUpdated": "2026-12-23T09:56:46Z",
-  "sourcesChecked": 8,
+  "lastUpdated": "2026-12-24T10:19:43Z",
+  "sourcesChecked": 9,
   "sourceErrors": [
     "Anthropic: HTTPError",
-    "Google DeepMind: ParseError",
     "Adobe: HTTPError",
     "Perplexity: HTTPError"
   ],
   "note": "Items are collected from company-owned feeds. Each item links to its original publisher. This feed is a discovery shortlist, not a guarantee that every item is a consumer-ready tool; review the announcement before relying on availability or pricing.",
   "tools": [
     {
-      "id": "1128502185050438237",
+      "id": "2513602821369871436",
       "title": "Zuora closes the agent optimization loop: Turning production traces for agentic RL with Amazon Bedrock AgentCore and Amazon SageMaker AI",
       "company": "AWS",
       "date": "2026-12-22",
@@ -21,7 +20,7 @@
       "status": "Needs review"
     },
     {
-      "id": "5495754904243530213",
+      "id": "8588054409056026934",
       "title": "Build a self-correcting Text-to-SQL agent with semantic caching on Amazon Bedrock",
       "company": "AWS",
       "date": "2026-12-22",
@@ -32,7 +31,7 @@
       "status": "Needs review"
     },
     {
-      "id": "6401304436865315117",
+      "id": "1390263759753362411",
       "title": "Author Dogwood policies in your coding agent for Amazon Bedrock AgentCore",
       "company": "AWS",
       "date": "2026-12-22",
@@ -43,7 +42,7 @@
       "status": "Needs review"
     },
     {
-      "id": "551418493664162990",
+      "id": "6259600702280926991",
       "title": "Open source local AI for text, speech, and LLMs with memory on macOS",
       "company": "AWS",
       "date": "2026-12-21",
@@ -54,7 +53,7 @@
       "status": "Needs review"
     },
     {
-      "id": "5404324906884937163",
+      "id": "15752124347767954",
       "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
       "company": "OpenAI",
       "date": "2026-12-18",
@@ -65,29 +64,7 @@
       "status": "Needs review"
     },
     {
-      "id": "5647811277155095084",
-      "title": "Understanding AI agent costs: Agent-level cost visibility with Amazon Bedrock AgentCore",
-      "company": "AWS",
-      "date": "2026-12-18",
-      "summary": "AI agents choose their execution paths at runtime, which makes their costs hard to predict. This first post in a series explores agent cost visibility in Amazon Bedrock AgentCore Observability: how to attribute estimated costs to agents, sessions, traces, and spans, set Amazon CloudWatch cost alarms, and score cost efficiency against task success.",
-      "category": "AI product / capability",
-      "source": "https://aws.amazon.com/blogs/machine-learning/understanding-ai-agent-costs-agent-level-cost-visibility-with-amazon-bedrock-agentcore/",
-      "source_type": "Official company announcement",
-      "status": "Needs review"
-    },
-    {
-      "id": "4480953692494382953",
-      "title": "Agent-driven MLOps at GS Caltex with Amazon SageMaker AI, part 2",
-      "company": "AWS",
-      "date": "2026-12-17",
-      "summary": "GS Caltex and GS Neotek moved their existing machine learning models onto one standard template and a single Jenkins pipeline, and built an agent on Claude Code and Amazon Bedrock to run many ML projects at once. Onboarding a new model dropped from a week of work to a median of 4.3 hours.",
-      "category": "AI product / capability",
-      "source": "https://aws.amazon.com/blogs/machine-learning/agent-driven-mlops-at-gs-caltex-with-amazon-sagemaker-ai-part-2/",
-      "source_type": "Official company announcement",
-      "status": "Needs review"
-    },
-    {
-      "id": "7802897960881653306",
+      "id": "3921747412808247342",
       "title": "Muse Is Now Available in India: The World’s First Personal AI Agent Built for Everyone",
       "company": "Meta",
       "date": "2026-12-16",
@@ -98,7 +75,7 @@
       "status": "Needs review"
     },
     {
-      "id": "1170633099184102977",
+      "id": "2843253750439834921",
       "title": "A more helpful creative agent in Google Flow",
       "company": "Google",
       "date": "2026-12-15",
@@ -109,7 +86,7 @@
       "status": "Needs review"
     },
     {
-      "id": "1416508520459301722",
+      "id": "128291253346957348",
       "title": "Can Your Agent's Memory Find the Answer? Introducing recall-eval",
       "company": "Hugging Face",
       "date": "2026-12-09",
@@ -120,7 +97,7 @@
       "status": "Needs review"
     },
     {
-      "id": "2424957167846071075",
+      "id": "1053452586320373125",
       "title": "GLM-5.4 is now available on Mistral Cloud, on day zero.",
       "company": "Mistral AI",
       "date": "2026-12-02",
@@ -131,7 +108,7 @@
       "status": "Needs review"
     },
     {
-      "id": "3114429917271039307",
+      "id": "1295124742043908774",
       "title": "NVIDIA and AWS Bring Vera Rubin to General Availability on Amazon EC2, Advancing Agentic and Physical AI",
       "company": "NVIDIA",
       "date": "2026-12-01",
@@ -142,7 +119,7 @@
       "status": "Needs review"
     },
     {
-      "id": "5648822520048439151",
+      "id": "1875498682268938294",
       "title": "Swarms, Flocks, Gangs: How to build, train, and evaluate multi-agent systems",
       "company": "Hugging Face",
       "date": "2026-11-26",
@@ -153,7 +130,7 @@
       "status": "Needs review"
     },
     {
-      "id": "1196194684702687039",
+      "id": "1464134268941033236",
       "title": "Mistral raises €3B to make sovereign, open-weight AI the technology frontier",
       "company": "Mistral AI",
       "date": "2026-09-08",

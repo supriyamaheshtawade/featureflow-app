@@ -1,11 +1,26 @@
 {
-  "lastUpdated": "2026-12-23T09:56:42Z",
+  "lastUpdated": "2026-12-24T10:19:41Z",
   "note": "Automatically collected daily from official publisher feeds. Tap Check Latest Updates in FeatureFlow to import new items. Automatic feed coverage currently includes OpenAI, Google AI/DeepMind, Canva Engineering and Meta Newsroom (Instagram mentions). Claude/Anthropic and Runway do not currently have verified official RSS feeds in this collector; their updates are not claimed to be covered. Without the optional AI key, collected entries contain publisher summaries only; missing tutorial sections are left clearly unfilled rather than replaced with generic instructions. India/plan availability must be checked at the official source.",
-  "feedsChecked": 4,
-  "feedErrors": [
-    "Google DeepMind: ParseError"
-  ],
+  "feedsChecked": 5,
+  "feedErrors": [],
   "updates": [
+    {
+      "title": "A Sonnet for Another Machine",
+      "app": "ChatGPT",
+      "date": "2026-12-23",
+      "status": "Official announcement",
+      "importance": "Minor",
+      "description": "OpenAI investigates unexpected creative and social behaviors in teams of AI agents and explores the implications for alignment and control.",
+      "uses": "",
+      "steps": "",
+      "availability": "India and plan availability have not been independently verified. Check the official announcement and your account.",
+      "source": "https://openai.com/index/surprising-agent-behavior-in-eim1",
+      "video": "",
+      "_source": "OpenAI News",
+      "youtube_search_url": "https://www.youtube.com/results?search_query=ChatGPT+A+Sonnet+for+Another+Machine+beginner+tutorial",
+      "tutorial_videos": [],
+      "guide_status": "Needs tutorial"
+    },
     {
       "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
       "app": "ChatGPT",
@@ -288,9 +303,9 @@
       "uses": "",
       "steps": "",
       "availability": "India and plan availability have not been independently verified. Check the official announcement and your account.",
-      "source": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+      "source": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/",
       "video": "",
-      "_source": "Google AI",
+      "_source": "Google DeepMind",
       "youtube_search_url": "https://www.youtube.com/results?search_query=Google+Gemini+Advancing+frontier+cyber+defense+with+Gemini+Titanium+beginner+tutorial",
       "tutorial_videos": [],
       "guide_status": "Needs tutorial"
@@ -441,9 +456,9 @@
       "uses": "",
       "steps": "",
       "availability": "India and plan availability have not been independently verified. Check the official announcement and your account.",
-      "source": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/",
+      "source": "https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/",
       "video": "",
-      "_source": "Google AI",
+      "_source": "Google DeepMind",
       "youtube_search_url": "https://www.youtube.com/results?search_query=Google+Gemini+How+Gemini+4+is+helping+scientists+accelerate+their+research+beginner+tutorial",
       "tutorial_videos": [],
       "guide_status": "Needs tutorial"
