@@ -1,16 +1,15 @@
 {
-  "lastUpdated": "2026-12-27T10:14:52Z",
-  "sourcesChecked": 8,
+  "lastUpdated": "2026-12-28T11:27:23Z",
+  "sourcesChecked": 9,
   "sourceErrors": [
     "Anthropic: HTTPError",
-    "Google DeepMind: ParseError",
     "Adobe: HTTPError",
     "Perplexity: HTTPError"
   ],
   "note": "Items are collected from company-owned feeds. Each item links to its original publisher. This feed is a discovery shortlist, not a guarantee that every item is a consumer-ready tool; review the announcement before relying on availability or pricing.",
   "tools": [
     {
-      "id": "5523080473030305412",
+      "id": "1548278285019653380",
       "title": "Zuora closes the agent optimization loop: Turning production traces for agentic RL with Amazon Bedrock AgentCore and Amazon SageMaker AI",
       "company": "AWS",
       "date": "2026-12-22",
@@ -21,7 +20,7 @@
       "status": "Needs review"
     },
     {
-      "id": "5622134248264329503",
+      "id": "3525055356954004643",
       "title": "Build a self-correcting Text-to-SQL agent with semantic caching on Amazon Bedrock",
       "company": "AWS",
       "date": "2026-12-22",
@@ -32,7 +31,7 @@
       "status": "Needs review"
     },
     {
-      "id": "8046448854640587065",
+      "id": "4861976775583407880",
       "title": "Author Dogwood policies in your coding agent for Amazon Bedrock AgentCore",
       "company": "AWS",
       "date": "2026-12-22",
@@ -43,7 +42,7 @@
       "status": "Needs review"
     },
     {
-      "id": "1992561676066580625",
+      "id": "31806166327552087",
       "title": "Open source local AI for text, speech, and LLMs with memory on macOS",
       "company": "AWS",
       "date": "2026-12-21",
@@ -54,7 +53,7 @@
       "status": "Needs review"
     },
     {
-      "id": "6093359927511007954",
+      "id": "1023007509612921754",
       "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
       "company": "OpenAI",
       "date": "2026-12-18",
@@ -65,7 +64,7 @@
       "status": "Needs review"
     },
     {
-      "id": "1205538152789641597",
+      "id": "1454920468559945952",
       "title": "Muse Is Now Available in India: The World’s First Personal AI Agent Built for Everyone",
       "company": "Meta",
       "date": "2026-12-16",
@@ -76,7 +75,7 @@
       "status": "Needs review"
     },
     {
-      "id": "8556156404091467823",
+      "id": "4130605102725619839",
       "title": "A more helpful creative agent in Google Flow",
       "company": "Google",
       "date": "2026-12-15",
@@ -87,7 +86,7 @@
       "status": "Needs review"
     },
     {
-      "id": "554227304029644272",
+      "id": "3780637177861952574",
       "title": "Can Your Agent's Memory Find the Answer? Introducing recall-eval",
       "company": "Hugging Face",
       "date": "2026-12-09",
@@ -98,7 +97,7 @@
       "status": "Needs review"
     },
     {
-      "id": "5049400235244433440",
+      "id": "6260870322863458737",
       "title": "GLM-5.4 is now available on Mistral Cloud, on day zero.",
       "company": "Mistral AI",
       "date": "2026-12-02",
@@ -109,7 +108,7 @@
       "status": "Needs review"
     },
     {
-      "id": "697042320709102141",
+      "id": "4869220682350007578",
       "title": "NVIDIA and AWS Bring Vera Rubin to General Availability on Amazon EC2, Advancing Agentic and Physical AI",
       "company": "NVIDIA",
       "date": "2026-12-01",
@@ -120,7 +119,7 @@
       "status": "Needs review"
     },
     {
-      "id": "6200774827881717806",
+      "id": "2241272531195146448",
       "title": "Swarms, Flocks, Gangs: How to build, train, and evaluate multi-agent systems",
       "company": "Hugging Face",
       "date": "2026-11-26",
@@ -131,7 +130,7 @@
       "status": "Needs review"
     },
     {
-      "id": "2384456147307586773",
+      "id": "6017284331775306486",
       "title": "Mistral raises €3B to make sovereign, open-weight AI the technology frontier",
       "company": "Mistral AI",
       "date": "2026-09-08",
